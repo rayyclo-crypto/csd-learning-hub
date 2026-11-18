@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>中華基督教會燕京書院 2026至2027年度 中六 公民與社會發展科 測驗4 - 香港市民精神健康與公共衞生多方協作</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Noto Sans TC', sans-serif;
+    }
+
+    /* 三色筆模式動態樣式 */
+    .pen-mode-active .ans-topic {
+      color: #1d4ed8; /* blue-700 */
+      font-weight: 700;
+      background-color: #eff6ff;
+      padding: 1px 4px;
+      border-radius: 4px;
+    }
+    .pen-mode-active .ans-source {
+      color: #111827; /* gray-900 */
+      font-weight: 600;
+      border-bottom: 2px solid #4b5563;
+      padding: 0 2px;
+    }
+    .pen-mode-active .ans-explain {
+      color: #15803d; /* green-700 */
+      font-weight: 500;
+      background-color: #f0fdf4;
+      padding: 1px 4px;
+      border-radius: 4px;
+    }
+
+    /* 單題動態一對一資料高亮 (嚴格透過 body class 控制，預設隱藏) */
+    /* 第 (b) 題專屬高亮 */
+    .source-hl-active.hl-active-1b .pair-amber {
+      background-color: #fef3c7; /* amber-100 */
+      border-bottom: 2px solid #f59e0b;
+      color: #78350f;
+      font-weight: 600;
+      padding: 1px 4px;
+      border-radius: 4px;
+      transition: all 0.25s ease;
+    }
+    .source-hl-active.hl-active-1b .pair-teal {
+      background-color: #ccfbf1; /* teal-100 */
+      border-bottom: 2px solid #14b8a6;
+      color: #134e4a;
+      font-weight: 600;
+      padding: 1px 4px;
+      border-radius: 4px;
+      transition: all 0.25s ease;
+    }
+    .source-hl-active.hl-active-1b .svg-bar-hl-amber {
+      fill: #f59e0b !important;
+      stroke: #b45309;
+      stroke-width: 1.5;
+    }
+    .source-hl-active.hl-active-1b .svg-bar-hl-teal {
+      fill: #14b8a6 !important;
+      stroke: #0f766e;
+      stroke-width: 1.5;
+    }
+
+    /* 第 (c) 題專屬高亮 */
+    .source-hl-active.hl-active-1c .pair-rose {
+      background-color: #ffe4e6; /* rose-100 */
+      border-bottom: 2px solid #f43f5e;
+      color: #881337;
+      font-weight: 600;
+      padding: 1px 4px;
+      border-radius: 4px;
+      transition: all 0.25s ease;
+    }
+
+    /* 第 (d) 題專屬高亮 */
+    .source-hl-active.hl-active-1d .pair-purple {
+      background-color: #f3e8ff; /* purple-100 */
+      border-bottom: 2px solid #a855f7;
+      color: #581c87;
+      font-weight: 600;
+      padding: 1px 4px;
+      border-radius: 4px;
+      transition: all 0.25s ease;
+    }
+    .source-hl-active.hl-active-1d .pair-sky {
+      background-color: #e0f2fe; /* sky-100 */
+      border-bottom: 2px solid #0284c7;
+      color: #0c4a6e;
+      font-weight: 600;
+      padding: 1px 4px;
+      border-radius: 4px;
+      transition: all 0.25s ease;
+    }
+    .source-hl-active.hl-active-1d .pair-indigo {
+      background-color: #e0e7ff; /* indigo-100 */
+      border-bottom: 2px solid #4f46e5;
+      color: #312e81;
+      font-weight: 600;
+      padding: 1px 4px;
+      border-radius: 4px;
+      transition: all 0.25s ease;
+    }
+    /* 第 (d) 題「就你所知」段落專屬高亮 */
+    .source-hl-active.hl-active-1d .own-knowledge-hl {
+      background-color: #fef9c3; /* yellow-100 */
+      border-bottom: 2px dashed #ca8a04;
+      color: #713f12;
+      font-weight: 600;
+      padding: 1px 4px;
+      border-radius: 4px;
+    }
+
+    /* 左側資料卡片發光效果 */
+    .source-card-highlight {
+      border-color: #3b82f6 !important;
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+      background-color: #ffffff !important;
+    }
+
+    /* 自訂捲軸 */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased min-h-screen flex flex-col source-hl-active">
+
+  <!-- 頂部頁頭 (Header) -->
+  <header class="bg-gradient-to-r from-[#1e3a8a] to-[#3b82f6] border-b-4 border-blue-800 text-white shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 py-5 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+      <!-- 左側標題與標籤 -->
+      <div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="bg-yellow-400 text-blue-900 text-xs font-bold px-2.5 py-1 rounded-full uppercase tracking-wide shadow-sm">
+            <i class="fa-solid fa-graduation-cap mr-1"></i>HKDSE 公民與社會發展科
+          </span>
+          <span class="bg-blue-900/60 text-blue-100 text-xs px-2.5 py-0.5 rounded-full border border-blue-400/30">#多項選擇題</span>
+          <span class="bg-blue-900/60 text-blue-100 text-xs px-2.5 py-0.5 rounded-full border border-blue-400/30">#數據分析題</span>
+          <span class="bg-blue-900/60 text-blue-100 text-xs px-2.5 py-0.5 rounded-full border border-blue-400/30">#公共衞生</span>
+          <span class="bg-blue-900/60 text-blue-100 text-xs px-2.5 py-0.5 rounded-full border border-blue-400/30">#精神健康</span>
+          <span class="bg-blue-900/60 text-blue-100 text-xs px-2.5 py-0.5 rounded-full border border-blue-400/30">#多方持份者</span>
+        </div>
+        <h1 class="text-2xl font-bold mt-2 tracking-tight">
+          中華基督教會燕京書院 2026至2027年度 中六 公民與社會發展科 測驗4 - 香港市民精神健康與公共衞生多方協作
+        </h1>
+        <p class="text-blue-100 text-sm mt-1">
+          <i class="fa-solid fa-book-open mr-1.5"></i>主題三：互聯相依的當代世界 ｜ 課題3：公共衞生與人類健康（S6 CS-Quiz 04）
+        </p>
+      </div>
+
+      <!-- 右側毛玻璃資訊卡 -->
+      <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-lg p-3 text-right text-xs text-white shrink-0 self-end md:self-center shadow-inner">
+        <div class="font-semibold text-yellow-300 text-sm mb-1"><i class="fa-solid fa-clipboard-check mr-1"></i>測驗資訊概覽</div>
+        <p>學年：2026 - 2027 年度（中六級）</p>
+        <p>建議時限：25 分鐘 ｜ 總分：13 分</p>
+        <p class="text-blue-200 mt-0.5">三色筆可視化交互題解系統</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- 主體佈局 (RWD Grid 12欄) -->
+  <main class="max-w-7xl mx-auto px-4 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6 w-full flex-grow">
+
+    <!-- 左側欄位：固定式考卷資料冊 (lg:col-span-5) -->
+    <aside class="lg:col-span-5">
+      <div class="sticky top-6 bg-white rounded-xl shadow-md border border-gray-200 overflow-hidden">
+        <!-- 資料冊頁頭 -->
+        <div class="bg-gray-800 text-white px-4 py-3 flex justify-between items-center">
+          <div class="flex items-center gap-2 font-bold text-sm">
+            <i class="fa-solid fa-file-lines text-yellow-400"></i>
+            <span>考卷資料冊（細閱以下資料）</span>
+          </div>
+          <span class="bg-gray-700 text-xs px-2 py-0.5 rounded text-gray-200 font-medium">共 3 則資料</span>
+        </div>
+
+        <!-- 資料內容捲動區 -->
+        <div class="p-4 space-y-4 max-h-[calc(100vh-160px)] overflow-y-auto text-sm leading-relaxed">
+          
+          <!-- 資料 A (完整重新繪製 SVG 棒形圖) -->
+          <div id="source-card-A" class="bg-slate-50 border border-gray-200 rounded-lg p-3.5 hover:border-blue-300 transition-all">
+            <div class="flex items-center justify-between mb-2">
+              <span class="bg-blue-600 text-white text-xs font-bold px-2.5 py-0.5 rounded-md shadow-sm">
+                <i class="fa-solid fa-chart-column mr-1"></i>資料 A
+              </span>
+              <span class="text-xs text-gray-500">資料來源：《2022全港精神健康指數調查》</span>
+            </div>
+            <p class="font-bold text-gray-800 text-xs mb-2">資料 A：香港市民的精神健康指數平均分 (2015-2022)*</p>
+            
+            <!-- SVG 統計圖 -->
+            <div class="bg-white border border-gray-200 rounded-lg p-2.5 shadow-inner">
+              <svg viewBox="0 0 540 245" class="w-full h-auto select-none" role="img" aria-label="香港市民的精神健康指數平均分(2015-2022)棒形圖">
+                <!-- Y軸與水平虛線格線 -->
+                <line x1="55" y1="20" x2="55" y2="195" stroke="#374151" stroke-width="1.5"/>
+                <line x1="55" y1="195" x2="525" y2="195" stroke="#374151" stroke-width="1.5"/>
+                
+                <!-- 刻度 0 - 80 (每10分 = 20px, y=195 為 0分, y=35 為 80分) -->
+                <!-- 80 -->
+                <line x1="50" y1="35" x2="525" y2="35" stroke="#cbd5e1" stroke-dasharray="4 4" stroke-width="1"/>
+                <text x="44" y="39" text-anchor="end" font-size="11" fill="#374151">80</text>
+                <!-- 70 -->
+                <line x1="50" y1="55" x2="525" y2="55" stroke="#cbd5e1" stroke-dasharray="4 4" stroke-width="1"/>
+                <text x="44" y="59" text-anchor="end" font-size="11" fill="#374151">70</text>
+                <!-- 60 -->
+                <line x1="50" y1="75" x2="525" y2="75" stroke="#cbd5e1" stroke-dasharray="4 4" stroke-width="1"/>
+                <text x="44" y="79" text-anchor="end" font-size="11" fill="#374151">60</text>
+                <!-- 52分合格基準線 (195 - 52*2 = 91) -->
+                <line x1="55" y1="91" x2="525" y2="91" stroke="#ef4444" stroke-dasharray="3 3" stroke-width="1.2"/>
+                <text x="522" y="87" text-anchor="end" font-size="9.5" fill="#dc2626" font-weight="bold">合格線 (52分)</text>
+                <!-- 50 -->
+                <line x1="50" y1="95" x2="525" y2="95" stroke="#cbd5e1" stroke-dasharray="4 4" stroke-width="1"/>
+                <text x="44" y="99" text-anchor="end" font-size="11" fill="#374151">50</text>
+                <!-- 40 -->
+                <line x1="50" y1="115" x2="525" y2="115" stroke="#cbd5e1" stroke-dasharray="4 4" stroke-width="1"/>
+                <text x="44" y="119" text-anchor="end" font-size="11" fill="#374151">40</text>
+                <!-- 30 -->
+                <line x1="50" y1="135" x2="525" y2="135" stroke="#cbd5e1" stroke-dasharray="4 4" stroke-width="1"/>
+                <text x="44" y="139" text-anchor="end" font-size="11" fill="#374151">30</text>
+                <!-- 20 -->
+                <line x1="50" y1="155" x2="525" y2="155" stroke="#cbd5e1" stroke-dasharray="4 4" stroke-width="1"/>
+                <text x="44" y="159" text-anchor="end" font-size="11" fill="#374151">20</text>
+                <!-- 10 -->
+                <line x1="50" y1="175" x2="525" y2="175" stroke="#cbd5e1" stroke-dasharray="4 4" stroke-width="1"/>
+                <text x="44" y="179" text-anchor="end" font-size="11" fill="#374151">10</text>
+                <!-- 0 -->
+                <text x="44" y="199" text-anchor="end" font-size="11" fill="#374151">0</text>
+
+                <!-- Y軸標題 -->
+                <text x="16" y="115" text-anchor="middle" font-size="12" fill="#1f2937" font-weight="bold">分數</text>
+
+                <!-- 棒形數據 (height = val * 2, y = 195 - height) -->
+                <!-- 2015: 57.78 -> h=115.56, y=79.44 -->
+                <rect x="72" y="79.4" width="36" height="115.6" fill="#9ca3af" class="svg-bar-hl-amber transition-all"/>
+                <text x="90" y="73" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#111827">57.78</text>
+                <text x="90" y="212" text-anchor="middle" font-size="11" fill="#374151">2015</text>
+
+                <!-- 2016: 56.31 -> h=112.62, y=82.38 -->
+                <rect x="130" y="82.4" width="36" height="112.6" fill="#9ca3af" class="transition-all"/>
+                <text x="148" y="76" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#111827">56.31</text>
+                <text x="148" y="212" text-anchor="middle" font-size="11" fill="#374151">2016</text>
+
+                <!-- 2017: 59.75 -> h=119.5, y=75.5 -->
+                <rect x="188" y="75.5" width="36" height="119.5" fill="#9ca3af" class="svg-bar-hl-amber transition-all"/>
+                <text x="206" y="69" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#111827">59.75</text>
+                <text x="206" y="212" text-anchor="middle" font-size="11" fill="#374151">2017</text>
+
+                <!-- 2018: 50.20 -> h=100.4, y=94.6 -->
+                <rect x="246" y="94.6" width="36" height="100.4" fill="#9ca3af" class="svg-bar-hl-teal transition-all"/>
+                <text x="264" y="88" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#111827">50.20</text>
+                <text x="264" y="212" text-anchor="middle" font-size="11" fill="#374151">2018</text>
+
+                <!-- 2019: 46.41 -> h=92.82, y=102.18 -->
+                <rect x="304" y="102.2" width="36" height="92.8" fill="#9ca3af" class="svg-bar-hl-teal transition-all"/>
+                <text x="322" y="96" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#111827">46.41</text>
+                <text x="322" y="212" text-anchor="middle" font-size="11" fill="#374151">2019</text>
+
+                <!-- 2020年中: 45.12 -> h=90.24, y=104.76 -->
+                <rect x="362" y="104.8" width="36" height="90.2" fill="#9ca3af" class="svg-bar-hl-amber svg-bar-hl-teal transition-all"/>
+                <text x="380" y="98" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#111827">45.12</text>
+                <text x="380" y="212" text-anchor="middle" font-size="10" fill="#374151">2020年中</text>
+
+                <!-- 2021年中: 48.03 -> h=96.06, y=98.94 -->
+                <rect x="420" y="98.9" width="36" height="96.1" fill="#9ca3af" class="svg-bar-hl-teal transition-all"/>
+                <text x="438" y="93" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#111827">48.03</text>
+                <text x="438" y="212" text-anchor="middle" font-size="10" fill="#374151">2021年中</text>
+
+                <!-- 2022年中: 47.64 -> h=95.28, y=99.72 -->
+                <rect x="478" y="99.7" width="36" height="95.3" fill="#9ca3af" class="svg-bar-hl-amber svg-bar-hl-teal transition-all"/>
+                <text x="496" y="94" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#111827">47.64</text>
+                <text x="496" y="212" text-anchor="middle" font-size="10" fill="#374151">2022年中</text>
+
+                <!-- X軸標題 -->
+                <text x="290" y="236" text-anchor="middle" font-size="12" fill="#1f2937" font-weight="bold">年份</text>
+              </svg>
+            </div>
+            <p class="text-xs text-gray-600 mt-2">
+              <span class="pair-teal">*精神健康指數低於52分屬不合格水平；52至68分為可接受水平；72分或以上為狀況良好。</span>
+            </p>
+          </div>
+
+          <!-- 資料 B -->
+          <div id="source-card-B" class="bg-slate-50 border border-gray-200 rounded-lg p-3.5 hover:border-blue-300 transition-all">
+            <div class="flex items-center justify-between mb-2">
+              <span class="bg-teal-600 text-white text-xs font-bold px-2.5 py-0.5 rounded-md shadow-sm">
+                <i class="fa-solid fa-briefcase mr-1"></i>資料 B
+              </span>
+              <span class="text-xs text-gray-500">取材自「香港心聆」專題報道及調查</span>
+            </div>
+            <p class="text-gray-700 text-justify mb-2.5">
+              根據世界衞生組織的標準，健康不僅僅只是針對體格上的健康，精神健康也是重要部分。但在香港以至全球，精神健康往往未受到足夠的重視。<span class="pair-rose">香港是全球其中一個工時最長的地區，約4成受訪者每星期會超時工作4至8小時，在「工作與生活平衡排行榜」中，香港排名更是倒數第5位。</span>另一方面，<span class="pair-sky">73%的受訪者不清楚公司所提供的精神健康支援措施，約56%的受訪者更曾目睹職場內不恰當處理精神健康的情況。</span>《2022全港精神健康指數調查》則顯示，香港市民在多個生活範疇均面對沉重的精神健康壓力。
+            </p>
+
+            <!-- 內嵌數據表格 -->
+            <div class="bg-white border border-gray-200 rounded-lg overflow-hidden">
+              <div class="bg-teal-50 px-3 py-1.5 text-xs font-bold text-teal-900 border-b border-teal-100">
+                對受訪者精神健康有非常大／頗大負面影響的生活範疇
+              </div>
+              <table class="w-full text-xs text-left">
+                <thead>
+                  <tr class="bg-gray-100 text-gray-700 border-b border-gray-200">
+                    <th class="py-1.5 px-3 font-bold">生活範疇</th>
+                    <th class="py-1.5 px-3 font-bold text-right">比率</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-gray-100 text-gray-700">
+                  <tr class="pair-rose">
+                    <td class="py-1.5 px-3 font-medium">工作</td>
+                    <td class="py-1.5 px-3 text-right font-bold">33.5%</td>
+                  </tr>
+                  <tr>
+                    <td class="py-1.5 px-3">個人前途</td>
+                    <td class="py-1.5 px-3 text-right font-semibold">27.7%</td>
+                  </tr>
+                  <tr>
+                    <td class="py-1.5 px-3">學業</td>
+                    <td class="py-1.5 px-3 text-right font-semibold">22.6%</td>
+                  </tr>
+                  <tr>
+                    <td class="py-1.5 px-3">居住環境</td>
+                    <td class="py-1.5 px-3 text-right font-semibold">20.3%</td>
+                  </tr>
+                  <tr>
+                    <td class="py-1.5 px-3">子女</td>
+                    <td class="py-1.5 px-3 text-right font-semibold">19.1%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="text-[11px] text-gray-500 mt-1.5 text-right">資料來源：《2022全港精神健康指數調查》</p>
+          </div>
+
+          <!-- 資料 C -->
+          <div id="source-card-C" class="bg-slate-50 border border-gray-200 rounded-lg p-3.5 hover:border-blue-300 transition-all">
+            <div class="flex items-center justify-between mb-2">
+              <span class="bg-purple-600 text-white text-xs font-bold px-2.5 py-0.5 rounded-md shadow-sm">
+                <i class="fa-solid fa-hospital-user mr-1"></i>資料 C
+              </span>
+              <span class="text-xs text-gray-500">取材自「香港心聆」專題報道及調查</span>
+            </div>
+            <p class="text-gray-700 text-justify">
+              <span class="pair-purple">在香港公共醫療系統中，每10萬名香港人平均僅有4.8名精神科醫生，而其他高收入國家則有8.59名；香港精神科醫生的數量，只是世衞組織就香港人口建議數量的一半</span>；同時，<span class="pair-indigo">約有60%香港成年人並不知道醫院以外的其他精神健康服務途徑。有意見認為，政府應多管齊下，加強各項支援措施和服務，非政府組織則可在其關注的範疇，扮演教育和支援的角色。</span>
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </aside>
+
+    <!-- 右側欄位：控制導航列及題目工作區 (lg:col-span-7) -->
+    <section class="lg:col-span-7 space-y-5">
+
+      <!-- 右側控制列與導航 (Control Bar) -->
+      <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-200 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <!-- 左側：題號導航按鈕組 -->
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="text-xs font-bold text-gray-500 mr-1"><i class="fa-solid fa-list-ol mr-1"></i>選擇題目：</span>
+          <div class="inline-flex rounded-lg shadow-sm" role="group">
+            <button type="button" id="btn-tab-1a" onclick="switchTab('1a')" class="tab-btn px-3.5 py-2 text-sm font-bold rounded-l-lg border border-gray-200 bg-blue-600 text-white transition-all">
+              題 (a) <span class="text-xs font-normal opacity-90">(1分)</span>
+            </button>
+            <button type="button" id="btn-tab-1b" onclick="switchTab('1b')" class="tab-btn px-3.5 py-2 text-sm font-bold border-t border-b border-r border-gray-200 bg-white text-gray-700 hover:bg-gray-50 transition-all">
+              題 (b) <span class="text-xs font-normal text-gray-500">(4分)</span>
+            </button>
+            <button type="button" id="btn-tab-1c" onclick="switchTab('1c')" class="tab-btn px-3.5 py-2 text-sm font-bold border-t border-b border-gray-200 bg-white text-gray-700 hover:bg-gray-50 transition-all">
+              題 (c) <span class="text-xs font-normal text-gray-500">(2分)</span>
+            </button>
+            <button type="button" id="btn-tab-1d" onclick="switchTab('1d')" class="tab-btn px-3.5 py-2 text-sm font-bold rounded-r-lg border border-gray-200 bg-white text-gray-700 hover:bg-gray-50 transition-all">
+              題 (d) <span class="text-xs font-normal text-gray-500">(6分)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 右側：動態高亮 Switch 開關群組 -->
+        <div class="flex items-center gap-4 flex-wrap justify-end">
+          <!-- 三色筆 Switch -->
+          <label class="inline-flex items-center cursor-pointer select-none">
+            <input type="checkbox" id="toggle-pen" class="sr-only peer" checked onchange="togglePenMode()">
+            <div id="pill-pen" class="relative w-11 h-6 bg-gray-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-gradient-to-r peer-checked:from-blue-600 peer-checked:to-green-600"></div>
+            <span class="ms-2 text-xs font-bold text-gray-700"><i class="fa-solid fa-highlighter text-blue-600 mr-1"></i>三色筆解構</span>
+          </label>
+
+          <!-- 資料同色對應 Switch -->
+          <label class="inline-flex items-center cursor-pointer select-none">
+            <input type="checkbox" id="toggle-source-hl" class="sr-only peer" checked onchange="toggleSourceHl()">
+            <div id="pill-source-hl" class="relative w-11 h-6 bg-gray-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-gradient-to-r peer-checked:from-amber-500 peer-checked:to-purple-600"></div>
+            <span class="ms-2 text-xs font-bold text-gray-700"><i class="fa-solid fa-link text-amber-600 mr-1"></i>資料同色對應</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- ==================== 題目 (a) 工作區 ==================== -->
+      <div id="panel-1a" class="question-panel bg-white rounded-xl shadow-md border border-gray-200 p-6 space-y-6 pen-mode-active">
+        <!-- 題目頁頭 -->
+        <div class="flex flex-wrap justify-between items-center gap-2 border-b border-gray-100 pb-4">
+          <div class="flex items-center gap-2.5">
+            <span class="bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-1 rounded-md">第 (a) 題</span>
+            <h2 class="text-lg font-bold text-gray-900">多項選擇題：世界衞生組織對「健康」的定義</h2>
+          </div>
+          <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm font-semibold">滿分：1 分</span>
+        </div>
+
+        <!-- 題幹區塊 -->
+        <div class="bg-slate-50 p-4 rounded-lg border border-slate-200 text-sm space-y-2.5">
+          <p class="font-bold text-gray-900 text-base">根據世界衞生組織的標準，健康應包括以下哪個層面？</p>
+          <ul class="space-y-1.5 text-gray-700 pl-1">
+            <li>(1) 身體</li>
+            <li>(2) 社交</li>
+            <li>(3) 精神</li>
+          </ul>
+        </div>
+
+        <!-- 選擇題選項按鈕卡片 -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="mc-options-1a">
+          <button type="button" onclick="selectMcOption(this, false)" class="mc-btn text-left border-2 border-gray-200 rounded-xl p-3.5 hover:bg-gray-50 transition-all font-medium text-sm flex items-center justify-between">
+            <span><strong class="mr-2">A.</strong>只有 (1) 和 (2)</span>
+            <span class="mc-icon hidden"></span>
+          </button>
+          <button type="button" onclick="selectMcOption(this, false)" class="mc-btn text-left border-2 border-gray-200 rounded-xl p-3.5 hover:bg-gray-50 transition-all font-medium text-sm flex items-center justify-between">
+            <span><strong class="mr-2">B.</strong>只有 (1) 和 (3)</span>
+            <span class="mc-icon hidden"></span>
+          </button>
+          <button type="button" onclick="selectMcOption(this, false)" class="mc-btn text-left border-2 border-gray-200 rounded-xl p-3.5 hover:bg-gray-50 transition-all font-medium text-sm flex items-center justify-between">
+            <span><strong class="mr-2">C.</strong>只有 (2) 和 (3)</span>
+            <span class="mc-icon hidden"></span>
+          </button>
+          <button type="button" onclick="selectMcOption(this, true)" class="mc-btn text-left border-2 border-gray-200 rounded-xl p-3.5 hover:bg-gray-50 transition-all font-medium text-sm flex items-center justify-between">
+            <span><strong class="mr-2">D.</strong>(1)、(2) 和 (3)</span>
+            <span class="mc-icon hidden"></span>
+          </button>
+        </div>
+
+        <!-- 思考提示按鈕 -->
+        <div id="reveal-btn-wrap-1a" class="pt-2">
+          <button type="button" onclick="revealAns('1a')" class="w-full py-3 px-5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+            <i class="fa-solid fa-lightbulb text-yellow-300"></i>
+            <span>我已思考完畢，查看正確答案與解析</span>
+          </button>
+        </div>
+
+        <!-- 答案與深度解析區 (預設隱藏) -->
+        <div id="ans-area-1a" class="hidden space-y-5 pt-2 border-t border-gray-200">
+          <!-- 綠色正確答案與逐項解析框 -->
+          <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-4 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="bg-emerald-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+                <i class="fa-solid fa-check-circle mr-1"></i>正確答案：D. (1)、(2) 和 (3)
+              </span>
+              <span class="text-xs text-emerald-800 font-semibold">考點辨析：世衞全人健康定義</span>
+            </div>
+            <p class="text-sm text-emerald-950 leading-relaxed">
+              根據世界衞生組織（WHO）《組織法》對「健康」的權威定義：「健康不僅為疾病或羸弱之消除，而係<strong>體格（身體）、精神（心理）與社會（社交）之完全健康狀態</strong>。」
+            </p>
+            <ul class="space-y-2 text-sm text-gray-800">
+              <li class="flex items-start gap-2 bg-white/80 p-2.5 rounded-lg border border-red-200">
+                <span class="text-red-600 font-bold text-base leading-none mt-0.5">✗</span>
+                <div><strong>選項 A 錯誤：</strong>遺漏了 (3) 精神健康，未能涵蓋心理與情緒層面的健康狀態。</div>
+              </li>
+              <li class="flex items-start gap-2 bg-white/80 p-2.5 rounded-lg border border-red-200">
+                <span class="text-red-600 font-bold text-base leading-none mt-0.5">✗</span>
+                <div><strong>選項 B 錯誤：</strong>遺漏了 (2) 社交健康（即個體與他人建立良好人際關係及適應社會環境的能力）。同學切忌只讀資料 B 首句便誤選 B，必須結合課程既有概念作答！</div>
+              </li>
+              <li class="flex items-start gap-2 bg-white/80 p-2.5 rounded-lg border border-red-200">
+                <span class="text-red-600 font-bold text-base leading-none mt-0.5">✗</span>
+                <div><strong>選項 C 錯誤：</strong>遺漏了 (1) 身體健康（生理機能正常運作）。</div>
+              </li>
+              <li class="flex items-start gap-2 bg-white/95 p-2.5 rounded-lg border border-emerald-400">
+                <span class="text-emerald-600 font-bold text-base leading-none mt-0.5">✓</span>
+                <div><strong>選項 D 正確：</strong>完整涵蓋<strong>身體、社交及精神</strong>三大全人健康維度，三者相互影響、缺一不可。</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 延伸教學模塊：核心概念 -->
+          <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 space-y-1.5">
+            <h3 class="font-bold text-amber-900 text-sm flex items-center gap-1.5">
+              <span>🔍 核心概念：世界衞生組織（WHO）角色與全人健康觀</span>
+            </h3>
+            <p class="text-xs text-amber-900 leading-relaxed">
+              根據《公民與社會發展科課程及評估指引》主題三「公共衛生與人類健康」，學生需掌握世界衞生組織於全球公共衛生事務的角色和功能（包括制定健康標準與政策指南、監測全球健康趨勢、提供技術支援）。健康的三大支柱（身體、精神、社交）互為因果，例如長期精神壓力會削弱免疫力並引致社交退縮。
+            </p>
+          </div>
+
+          <!-- 延伸教學模塊：延伸預測 -->
+          <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 space-y-1.5">
+            <h3 class="font-bold text-blue-900 text-sm flex items-center gap-1.5">
+              <span>🚀 延伸預測：DSE 公共衞生課題的知識遷移考法</span>
+            </h3>
+            <p class="text-xs text-blue-900 leading-relaxed">
+              歷屆 DSE（如樣本試卷第 1e 題）曾考核世衞在傳染病防控的角色；未來試題則更傾向將視野擴展至<strong>「非傳染病與精神健康」</strong>，要求學生認識世衞發布的《精神健康行動計劃》及醫療人力資源建議標準（如資料 C 提及的每 10 萬人口精神科醫生比例），評估各地公共醫療系統的負荷能力。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 題目 (b) 工作區 ==================== -->
+      <div id="panel-1b" class="question-panel hidden bg-white rounded-xl shadow-md border border-gray-200 p-6 space-y-6 pen-mode-active">
+        <!-- 題目頁頭 -->
+        <div class="flex flex-wrap justify-between items-center gap-2 border-b border-gray-100 pb-4">
+          <div class="flex items-center gap-2.5">
+            <span class="bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-1 rounded-md">第 (b) 題</span>
+            <h2 class="text-lg font-bold text-gray-900">數據分析題：香港市民精神健康狀態的主要特徵</h2>
+          </div>
+          <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm font-semibold">滿分：4 分</span>
+        </div>
+
+        <!-- 題幹區塊 -->
+        <div class="bg-slate-50 p-4 rounded-lg border border-slate-200 text-sm">
+          <p class="font-bold text-gray-900 text-base">就資料 A，描述香港市民的精神健康狀態的兩個主要特徵。（4分）</p>
+          <p class="text-xs text-gray-500 mt-1.5"><i class="fa-solid fa-compass mr-1"></i>拆題策略：DSE「描述特徵」題（參考 2026 DSE 第 3b 題及樣本試卷第 1c 題），必須先用<strong>精準概括詞</strong>點出趨勢或水平（如「整體呈下跌趨勢」、「持續處於不合格水平」），再引用<strong>起止年份、極值及具體數據</strong>作實證支持，切忌只逐年報數！</p>
+        </div>
+
+        <!-- 思考提示按鈕 -->
+        <div id="reveal-btn-wrap-1b" class="pt-2">
+          <button type="button" onclick="revealAns('1b')" class="w-full py-3 px-5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+            <i class="fa-solid fa-lightbulb text-yellow-300"></i>
+            <span>我已思考完畢，查看正確答案與解析</span>
+          </button>
+        </div>
+
+        <!-- 答案與深度解析區 (預設隱藏) -->
+        <div id="ans-area-1b" class="hidden space-y-5 pt-2 border-t border-gray-200">
+          
+          <!-- 三色筆 + 同色資料對應圖例 -->
+          <div class="bg-slate-100 rounded-lg p-3 flex flex-wrap items-center justify-between gap-2 text-xs border border-slate-200">
+            <div class="flex items-center gap-3 flex-wrap">
+              <span class="font-bold text-gray-700">三色筆圖例：</span>
+              <span class="text-blue-700 font-bold bg-blue-50 px-2 py-0.5 rounded border border-blue-200">藍字：主題句 (特徵概括)</span>
+              <span class="text-gray-900 font-semibold border-b-2 border-gray-600 px-1">黑字：引用資料 (數據實證)</span>
+              <span class="text-green-700 font-medium bg-green-50 px-2 py-0.5 rounded border border-green-200">綠字：推論解釋 (幅度/標準比對)</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-gray-500">資料對應色：</span>
+              <span class="bg-amber-100 text-amber-900 border-b-2 border-amber-500 px-1.5 py-0.5 rounded font-semibold">資料A (整體跌勢)</span>
+              <span class="bg-teal-100 text-teal-900 border-b-2 border-teal-500 px-1.5 py-0.5 rounded font-semibold">資料A (合格線比對)</span>
+            </div>
+          </div>
+
+          <!-- 特徵一：虛線框 -->
+          <div class="border border-dashed border-gray-300 bg-slate-50/60 rounded-xl p-4 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-amber-900 bg-amber-100 px-2 py-0.5 rounded">特徵一：縱向時間變化 — 整體呈波動下跌趨勢（2分）</span>
+              <span class="text-xs text-gray-400">對應資料 A 棒形圖</span>
+            </div>
+            <p class="text-sm leading-relaxed text-gray-800">
+              <span class="ans-topic">首先，2015 年至 2022 年間，香港市民的精神健康指數平均分整體呈現反覆下跌的惡化趨勢。</span>
+              <span class="ans-source pair-amber">根據資料 A，指數由 2015 年的 57.78 分先輕微升至 2017 年的最高位 59.75 分，其後連年下滑至 2020 年中的最低點 45.12 分；儘管 2021 年中微升至 48.03 分，但 2022 年中再次回落至 47.64 分。</span>
+              <span class="ans-explain">綜觀整個調查期，2022 年中的平均分較 2015 年累計下跌了 10.14 分（跌幅達 17.6%），反映香港市民的精神健康狀況在八年間明顯轉差。</span>
+            </p>
+          </div>
+
+          <!-- 特徵二：虛線框 -->
+          <div class="border border-dashed border-gray-300 bg-slate-50/60 rounded-xl p-4 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-teal-900 bg-teal-100 px-2 py-0.5 rounded">特徵二：橫向標準對照 — 近年持續低於合格水平（2分）</span>
+              <span class="text-xs text-gray-400">對應資料 A 附註標準</span>
+            </div>
+            <p class="text-sm leading-relaxed text-gray-800">
+              <span class="ans-topic">其次，自 2018 年起，香港市民的精神健康指數平均分持續處於「不合格」的偏低水平，且從未達到「狀況良好」。</span>
+              <span class="ans-source pair-teal">根據資料 A，指數低於 52 分屬不合格水平，而 2018 年至 2022 年中的平均分分別為 50.20 分、46.41 分、45.12 分、48.03 分及 47.64 分，連續五年低於 52 分的合格線。</span>
+              <span class="ans-explain">即使在表現最好的 2015 至 2017 年間（56.31 至 59.75 分），亦僅處於「可接受水平」（52 至 68 分），距離 72 分或以上的「狀況良好」仍有相當差距，可見香港市民整體精神健康狀態長期欠佳。</span>
+            </p>
+          </div>
+
+          <!-- 延伸教學模塊：核心評分標準 -->
+          <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 space-y-2">
+            <h3 class="font-bold text-amber-900 text-sm flex items-center gap-1.5">
+              <span>🔍 核心評分標準（數據描述題 4 分滿分法則）</span>
+            </h3>
+            <div class="overflow-x-auto">
+              <table class="w-full text-xs text-left border-collapse">
+                <thead>
+                  <tr class="bg-amber-100/80 text-amber-950 border-b border-amber-300">
+                    <th class="p-2 font-bold">分數</th>
+                    <th class="p-2 font-bold">考評局給分準則</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-amber-200 text-amber-900">
+                  <tr>
+                    <td class="p-2 font-bold whitespace-nowrap">3 - 4 分</td>
+                    <td class="p-2">能準確歸納<strong>兩個不同維度的特徵</strong>（例如「整體下跌趨勢」＋「2018年起持續不合格」），並<strong>完整引用對應年份及具體數字（含附註基準線）</strong>支持說明。</td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-bold whitespace-nowrap">1 - 2 分</td>
+                    <td class="p-2">只能指出一個特徵，或只作流水賬式羅列各年分數而缺乏歸納概括（如「2015年57.78分，2016年56.31分……」）。</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 延伸教學模塊：延伸預測 -->
+          <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 space-y-1.5">
+            <h3 class="font-bold text-blue-900 text-sm flex items-center gap-1.5">
+              <span>🚀 延伸預測：數據題的「雙重特徵拆解公式」</span>
+            </h3>
+            <p class="text-xs text-blue-900 leading-relaxed">
+              參考 <strong>2026 DSE 第 3b 題</strong>（「描述資料 A 所示電子商貿銷售金額的兩項特徵，4分」），凡遇時間序列統計圖，務必運用<strong>「一縱一橫」公式</strong>：① <strong>縱向看變化</strong>（起點至終點升跌趨勢、轉折點/極值）；② <strong>橫向看標準/比例</strong>（留意圖表下方的<strong>星號附註「*」</strong>，如本題的「52分合格線」，這往往是第二個得分點的關鍵陷阱！）。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 題目 (c) 工作區 ==================== -->
+      <div id="panel-1c" class="question-panel hidden bg-white rounded-xl shadow-md border border-gray-200 p-6 space-y-6 pen-mode-active">
+        <!-- 題目頁頭 -->
+        <div class="flex flex-wrap justify-between items-center gap-2 border-b border-gray-100 pb-4">
+          <div class="flex items-center gap-2.5">
+            <span class="bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-1 rounded-md">第 (c) 題</span>
+            <h2 class="text-lg font-bold text-gray-900">原因分析題：影響香港市民精神健康的社會因素</h2>
+          </div>
+          <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm font-semibold">滿分：2 分</span>
+        </div>
+
+        <!-- 題幹區塊 -->
+        <div class="bg-slate-50 p-4 rounded-lg border border-slate-200 text-sm">
+          <p class="font-bold text-gray-900 text-base">參考資料 B，指出及說明影響香港市民精神健康的一個社會因素。（2分）</p>
+          <p class="text-xs text-gray-500 mt-1.5"><i class="fa-solid fa-compass mr-1"></i>拆題策略：題目要求指出<strong>「一個社會因素」</strong>（如超時工作的職場文化、居住環境擠迫等），必須包含「指出因素（1分）」＋「引用資料 B 數據並說明如何損害精神健康（1分）」。</p>
+        </div>
+
+        <!-- 思考提示按鈕 -->
+        <div id="reveal-btn-wrap-1c" class="pt-2">
+          <button type="button" onclick="revealAns('1c')" class="w-full py-3 px-5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+            <i class="fa-solid fa-lightbulb text-yellow-300"></i>
+            <span>我已思考完畢，查看正確答案與解析</span>
+          </button>
+        </div>
+
+        <!-- 答案與深度解析區 (預設隱藏) -->
+        <div id="ans-area-1c" class="hidden space-y-5 pt-2 border-t border-gray-200">
+          
+          <!-- 三色筆 + 同色資料對應圖例 -->
+          <div class="bg-slate-100 rounded-lg p-3 flex flex-wrap items-center justify-between gap-2 text-xs border border-slate-200">
+            <div class="flex items-center gap-3 flex-wrap">
+              <span class="font-bold text-gray-700">三色筆圖例：</span>
+              <span class="text-blue-700 font-bold bg-blue-50 px-2 py-0.5 rounded border border-blue-200">藍字：主題句 (指出社會因素)</span>
+              <span class="text-gray-900 font-semibold border-b-2 border-gray-600 px-1">黑字：引用資料 (證據)</span>
+              <span class="text-green-700 font-medium bg-green-50 px-2 py-0.5 rounded border border-green-200">綠字：推論解釋 (因果機制)</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-gray-500">資料對應色：</span>
+              <span class="bg-rose-100 text-rose-900 border-b-2 border-rose-500 px-1.5 py-0.5 rounded font-semibold">資料B (工時與工作壓力)</span>
+            </div>
+          </div>
+
+          <!-- 論點一：虛線框 -->
+          <div class="border border-dashed border-gray-300 bg-slate-50/60 rounded-xl p-4 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-rose-900 bg-rose-100 px-2 py-0.5 rounded">核心得分點：工時過長與工作壓力沉重的社會文化（2分）</span>
+              <span class="text-xs text-gray-400">對應資料 B 文字及表格</span>
+            </div>
+            <p class="text-sm leading-relaxed text-gray-800">
+              <span class="ans-topic">香港社會普遍存在工時過長及缺乏工作與生活平衡的職場文化，成為影響市民精神健康的主要社會因素。</span>
+              <span class="ans-source pair-rose">根據資料 B，香港是全球其中一個工時最長的地區，約 4 成受訪者每星期超時工作 4 至 8 小時，在「工作與生活平衡排行榜」中排名倒數第 5 位，更有高達 33.5% 的受訪者表示「工作」對其精神健康有非常大或頗大的負面影響（居各範疇之首）。</span>
+              <span class="ans-explain">由於香港競爭激烈、加班文化盛行，僱員長期處於高壓狀態下，缺乏足夠的休息時間及社交消閒活動來舒緩情緒，久而久之容易累積焦慮與精神疲勞，損害精神健康。</span>
+            </p>
+          </div>
+
+          <!-- 補充可接受角度提示框 -->
+          <div class="bg-slate-50 border border-slate-200 rounded-lg p-3 text-xs text-gray-600">
+            <strong><i class="fa-solid fa-circle-info text-blue-600 mr-1"></i>其他可接受答案方向（任選其一即可）：</strong><br>
+            • <strong>職場對精神健康缺乏認知與支援：</strong>資料 B 顯示 73% 受訪者不清楚公司支援措施，約 56% 曾目睹職場不恰當處理精神健康情況，使僱員因擔心標籤效應而不敢求助。<br>
+            • <strong>居住環境狹窄擠迫／競爭性教育制度：</strong>資料 B 表格顯示「學業」（22.6%）及「居住環境」（20.3%）亦對市民精神健康造成顯著負面影響。
+          </div>
+
+          <!-- 延伸教學模塊：核心概念 -->
+          <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 space-y-1.5">
+            <h3 class="font-bold text-amber-900 text-sm flex items-center gap-1.5">
+              <span>🔍 核心概念：健康的社會決定因素（Social Determinants of Health）</span>
+            </h3>
+            <p class="text-xs text-amber-900 leading-relaxed">
+              根據世界衞生組織的公共衞生框架，個人健康並非單純取決於生理遺傳，更深受<strong>工作條件、居住環境、教育壓力及社會支援網絡</strong>等「社會決定因素」影響。作答 2 分「指出及說明」題時，必須呈現清晰的<strong>「因素 → 數據佐證 → 心理影響機制」</strong>因果鏈。
+            </p>
+          </div>
+
+          <!-- 延伸教學模塊：延伸預測 -->
+          <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 space-y-1.5">
+            <h3 class="font-bold text-blue-900 text-sm flex items-center gap-1.5">
+              <span>🚀 延伸預測：DSE 2分「原因／因素題」的精準取分技巧</span>
+            </h3>
+            <p class="text-xs text-blue-900 leading-relaxed">
+              參考 <strong>樣本試卷第 1b 題</strong>（「指出及說明一個導致全球出現『疫苗猶豫』的原因，2分」），這類題目切忌寫成冗長論文而浪費時間，但亦不可只抄資料而不作解釋。同學應緊記<strong>「一個核心概念詞 + 具體數據 + 一句心理/生理影響推論」</strong>，控制在 80-110 字內即可穩奪滿分。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 題目 (d) 工作區 ==================== -->
+      <div id="panel-1d" class="question-panel hidden bg-white rounded-xl shadow-md border border-gray-200 p-6 space-y-6 pen-mode-active">
+        <!-- 題目頁頭 -->
+        <div class="flex flex-wrap justify-between items-center gap-2 border-b border-gray-100 pb-4">
+          <div class="flex items-center gap-2.5">
+            <span class="bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-1 rounded-md">第 (d) 題</span>
+            <h2 class="text-lg font-bold text-gray-900">長題目論述：不同持份者如何改善香港市民的精神健康</h2>
+          </div>
+          <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm font-semibold">滿分：6 分</span>
+        </div>
+
+        <!-- 題幹區塊 -->
+        <div class="bg-slate-50 p-4 rounded-lg border border-slate-200 text-sm">
+          <p class="font-bold text-gray-900 text-base">在香港，不同持份者可如何改善市民的精神健康狀況？參考所提供的資料及就你所知，解釋你的答案。（6分）</p>
+          <p class="text-xs text-gray-500 mt-1.5"><i class="fa-solid fa-compass mr-1"></i>拆題策略：題目明確要求<strong>「不同持份者」</strong>並<strong>「參考所提供的資料及就你所知」</strong>。6 分題建議分<strong>3 個不同持份者段落</strong>作答（每點 2 分）：① 特區政府（對應資料 C 醫療人手）；② 企業／僱主（對應資料 B 職場支援）；③ 非政府組織與個人／學校（結合資料 C 與「就你所知」）。</p>
+        </div>
+
+        <!-- 思考提示按鈕 -->
+        <div id="reveal-btn-wrap-1d" class="pt-2">
+          <button type="button" onclick="revealAns('1d')" class="w-full py-3 px-5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+            <i class="fa-solid fa-lightbulb text-yellow-300"></i>
+            <span>我已思考完畢，查看正確答案與解析</span>
+          </button>
+        </div>
+
+        <!-- 答案與深度解析區 (預設隱藏) -->
+        <div id="ans-area-1d" class="hidden space-y-5 pt-2 border-t border-gray-200">
+          
+          <!-- 三色筆 + 同色資料對應圖例 -->
+          <div class="bg-slate-100 rounded-lg p-3 flex flex-wrap items-center justify-between gap-2 text-xs border border-slate-200">
+            <div class="flex items-center gap-2.5 flex-wrap">
+              <span class="font-bold text-gray-700">三色筆：</span>
+              <span class="text-blue-700 font-bold bg-blue-50 px-2 py-0.5 rounded border border-blue-200">藍字：主題句 (持份者及方向)</span>
+              <span class="text-gray-900 font-semibold border-b-2 border-gray-600 px-1">黑字：資料問題/政策實例</span>
+              <span class="text-green-700 font-medium bg-green-50 px-2 py-0.5 rounded border border-green-200">綠字：建議措施及成效</span>
+            </div>
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="bg-purple-100 text-purple-900 border-b-2 border-purple-500 px-1.5 py-0.5 rounded font-semibold">資料C (政府醫療)</span>
+              <span class="bg-sky-100 text-sky-900 border-b-2 border-sky-500 px-1.5 py-0.5 rounded font-semibold">資料B (企業僱主)</span>
+              <span class="bg-indigo-100 text-indigo-900 border-b-2 border-indigo-500 px-1.5 py-0.5 rounded font-semibold">資料C (非政府組織)</span>
+              <span class="bg-yellow-100 text-yellow-900 border-b-2 border-dashed border-yellow-600 px-1.5 py-0.5 rounded font-semibold">就你所知</span>
+            </div>
+          </div>
+
+          <!-- 持份者一：特區政府 (參考資料 C + 就你所知) -->
+          <div class="border border-dashed border-gray-300 bg-slate-50/60 rounded-xl p-4 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-purple-900 bg-purple-100 px-2 py-0.5 rounded">持份者一：特區政府 — 增撥公共醫療資源與基層支援（2分）</span>
+              <span class="text-xs text-gray-400">參考資料 C 及就你所知</span>
+            </div>
+            <p class="text-sm leading-relaxed text-gray-800">
+              <span class="ans-topic">首先，特區政府應增撥資源擴充精神科醫療人手，並加強社區基層精神健康服務的宣傳。</span>
+              <span class="ans-source pair-purple">根據資料 C，香港公共醫療系統每 10 萬人口僅有 4.8 名精神科醫生，遠低於其他高收入國家的 8.59 名，僅達世衞建議數量的一半；同時約 60% 成年人不知道醫院以外的服務途徑。</span>
+              <span class="ans-explain">因此，政府應增加本地大學醫科精神科培訓名額及引入合資格海外專才，縮短公營專科輪候時間；此外，<span class="own-knowledge-hl">就我所知，政府可透過「精神健康諮詢委員會」及地區康健中心加強公眾宣傳（例如「陪我講 Shall We Talk」計劃）</span>，讓市民及早認識社區輔導渠道，實現「及早識別、及早介入」。</span>
+            </p>
+          </div>
+
+          <!-- 持份者二：企業及僱主 (參考資料 B + 就你所知) -->
+          <div class="border border-dashed border-gray-300 bg-slate-50/60 rounded-xl p-4 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-sky-900 bg-sky-100 px-2 py-0.5 rounded">持份者二：企業及僱主 — 營造精神健康友善職場環境（2分）</span>
+              <span class="text-xs text-gray-400">參考資料 B 及就你所知</span>
+            </div>
+            <p class="text-sm leading-relaxed text-gray-800">
+              <span class="ans-topic">其次，企業及僱主應推行家庭友善及精神健康友善措施，減輕僱員的工作壓力並消除職場歧視。</span>
+              <span class="ans-source pair-sky">根據資料 B，73% 受訪者不清楚公司提供的精神健康支援措施，約 56% 曾目睹職場內不恰當處理精神健康的情況，且超時工作現象普遍。</span>
+              <span class="ans-explain">僱主應主動向員工清晰講解僱員支援計劃（EAP）及心理輔導服務，為管理層提供情緒支援培訓以妥善處理員工情緒困擾；同時，<span class="own-knowledge-hl">就我所知，企業可簽署《精神健康職場約章》，推行彈性上班時間、合理分配工作量及設立「精神健康假期」</span>，促進工作與生活平衡，從源頭預防職業倦怠。</span>
+            </p>
+          </div>
+
+          <!-- 持份者三：非政府組織與學校／個人 (參考資料 C + 就你所知) -->
+          <div class="border border-dashed border-amber-400 bg-amber-50/30 rounded-xl p-4 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-indigo-900 bg-indigo-100 px-2 py-0.5 rounded">持份者三：非政府組織（及個人／學校）— 深化社區教育與互助支援（2分）</span>
+              <span class="text-xs font-semibold text-yellow-800"><i class="fa-solid fa-brain mr-1"></i>參考資料 C 及就你所知</span>
+            </div>
+            <p class="text-sm leading-relaxed text-gray-800">
+              <span class="ans-topic">最後，非政府組織（NGO）應積極發揮社區教育與外展支援的角色，而個人亦須建立健康生活模式及正向抗逆力。</span>
+              <span class="ans-source pair-indigo">根據資料 C，非政府組織可在其關注的範疇扮演教育和支援的角色，填補醫院服務的不足。</span>
+              <span class="ans-explain"><span class="own-knowledge-hl">就我所知，本地社福機構（如香港心聆、撒瑪利亞防止自殺會）可透過舉辦精神健康急救課程、設立 24 小時情緒支援熱線及同路人分享會</span>，消除社會對精神病的污名化；同時，市民個人亦應培養規律運動、充足睡眠及主動向親友或專業人士傾訴的習慣，全面提升身心抗逆力。</span>
+            </p>
+          </div>
+
+          <!-- 延伸教學模塊：核心評分標準 -->
+          <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 space-y-2">
+            <h3 class="font-bold text-amber-900 text-sm flex items-center gap-1.5">
+              <span>🔍 核心評分標準（DSE 6分「不同持份者」建議題給分準則）</span>
+            </h3>
+            <div class="overflow-x-auto">
+              <table class="w-full text-xs text-left border-collapse">
+                <thead>
+                  <tr class="bg-amber-100/80 text-amber-950 border-b border-amber-300">
+                    <th class="p-2 font-bold">分數</th>
+                    <th class="p-2 font-bold">評核表現指標</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-amber-200 text-amber-900">
+                  <tr>
+                    <td class="p-2 font-bold whitespace-nowrap">5 - 6 分</td>
+                    <td class="p-2">能清晰劃分<strong>三個不同持份者（如政府、企業僱主、非政府組織／個人）</strong>；每項建議均能<strong>對症下藥回應資料 B 及 C 揭示的具體問題</strong>，並結合<strong>「就你所知」</strong>（如《精神健康職場約章》、精神健康急救、地區康健中心等）具體闡述其改善成效。</td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-bold whitespace-nowrap">3 - 4 分</td>
+                    <td class="p-2">能提出兩個持份者的角色，或提出三個持份者但建議較空泛（如只寫「政府應多宣傳、公司應關心員工」），缺乏資料數據支撐及「就你所知」實例。</td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-bold whitespace-nowrap">1 - 2 分</td>
+                    <td class="p-2">僅能從單一持份者角度作答，或只是重複抄錄資料中的問題而未提出可行改善方案。</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 延伸教學模塊：延伸預測 -->
+          <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 space-y-1.5">
+            <h3 class="font-bold text-blue-900 text-sm flex items-center gap-1.5">
+              <span>🚀 延伸預測：DSE 公民科高頻「多持份者協作」題型規律</span>
+            </h3>
+            <p class="text-xs text-blue-900 leading-relaxed">
+              1. <strong>持份者分析框架（Stakeholder Matrix）：</strong>無論在主題三「公共衞生」（本題）或「可持續發展」（如環保減廢），一旦題目出現<strong>「不同持份者可如何……」</strong>，同學應立即調用<strong>「政府（政策與資源）＋ 商界／學校（環境與制度）＋ 非政府組織（教育與支援）＋ 個人（習慣與責任）」</strong>四層結構，確保角度不重複。<br>
+              2. <strong>跨課題聯繫：</strong>試題亦可能結合<strong>「科技發展與資訊素養」</strong>，探討人工智能（AI 情緒支援聊天機械人、遙距醫療）在輔助精神健康服務方面的機遇與私隱/倫理挑戰。
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- 頁腳 (Footer) -->
+  <footer class="bg-gray-900 text-gray-400 py-4 border-t border-gray-800 text-center text-xs mt-auto">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-2">
+      <span>© 2026-2027 中華基督教會燕京書院 ｜ 高中公民與社會發展科 數位化互動題解系統</span>
+      <span class="text-gray-500">依據《公民與社會發展科課程及評估指引（中四至中六）》編製</span>
+    </div>
+  </footer>
+
+  <!-- JavaScript 互動邏輯 -->
+  <script>
+    // 記錄每題答案是否已揭曉
+    const revealedState = {
+      '1a': false,
+      '1b': false,
+      '1c': false,
+      '1d': false
+    };
+
+    let currentTab = '1a';
+
+    // 1. 切換題目 Tab
+    function switchTab(tabId) {
+      currentTab = tabId;
+
+      // 隱藏所有題目面板，顯示目標面板
+      document.querySelectorAll('.question-panel').forEach(panel => {
+        panel.classList.add('hidden');
+      });
+      const targetPanel = document.getElementById('panel-' + tabId);
+      if (targetPanel) {
+        targetPanel.classList.remove('hidden');
+      }
+
+      // 更新導航按鈕外觀
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('bg-blue-600', 'text-white');
+        btn.classList.add('bg-white', 'text-gray-700', 'hover:bg-gray-50');
+        const subSpan = btn.querySelector('span');
+        if (subSpan) {
+          subSpan.classList.remove('opacity-90', 'text-white');
+          subSpan.classList.add('text-gray-500');
+        }
+      });
+
+      const activeBtn = document.getElementById('btn-tab-' + tabId);
+      if (activeBtn) {
+        activeBtn.classList.remove('bg-white', 'text-gray-700', 'hover:bg-gray-50');
+        activeBtn.classList.add('bg-blue-600', 'text-white');
+        const activeSub = activeBtn.querySelector('span');
+        if (activeSub) {
+          activeSub.classList.remove('text-gray-500');
+          activeSub.classList.add('opacity-90');
+        }
+      }
+
+      // 呼叫更新左側資料高亮狀態
+      updateSourceHighlightState();
+    }
+
+    // 2. 揭曉答案與解析
+    function revealAns(tabId) {
+      revealedState[tabId] = true;
+
+      const wrapBtn = document.getElementById('reveal-btn-wrap-' + tabId);
+      const ansArea = document.getElementById('ans-area-' + tabId);
+
+      if (wrapBtn) wrapBtn.classList.add('hidden');
+      if (ansArea) ansArea.classList.remove('hidden');
+
+      // 呼叫更新左側資料高亮狀態
+      updateSourceHighlightState();
+    }
+
+    // 選擇題按鈕點擊互動
+    function selectMcOption(btnEl, isCorrect) {
+      const container = document.getElementById('mc-options-1a');
+      container.querySelectorAll('.mc-btn').forEach(b => {
+        b.classList.remove('border-green-500', 'bg-green-50/50', 'text-green-800', 'border-red-400', 'bg-red-50/50', 'text-red-800');
+        b.classList.add('border-gray-200');
+        const icon = b.querySelector('.mc-icon');
+        if (icon) {
+          icon.classList.add('hidden');
+          icon.innerHTML = '';
+        }
+      });
+
+      btnEl.classList.remove('border-gray-200');
+      const iconSpan = btnEl.querySelector('.mc-icon');
+      iconSpan.classList.remove('hidden');
+
+      if (isCorrect) {
+        btnEl.classList.add('border-green-500', 'bg-green-50/50', 'text-green-800');
+        iconSpan.innerHTML = '<i class="fa-solid fa-circle-check text-green-600 text-base"></i>';
+      } else {
+        btnEl.classList.add('border-red-400', 'bg-red-50/50', 'text-red-800');
+        iconSpan.innerHTML = '<i class="fa-solid fa-circle-xmark text-red-500 text-base"></i>';
+      }
+    }
+
+    // 3. 切換三色筆模式
+    function togglePenMode() {
+      const isChecked = document.getElementById('toggle-pen').checked;
+      document.querySelectorAll('.question-panel').forEach(panel => {
+        if (isChecked) {
+          panel.classList.add('pen-mode-active');
+        } else {
+          panel.classList.remove('pen-mode-active');
+        }
+      });
+    }
+
+    // 4. 切換資料同色對應高亮開關
+    function toggleSourceHl() {
+      const isChecked = document.getElementById('toggle-source-hl').checked;
+      if (isChecked) {
+        document.body.classList.add('source-hl-active');
+      } else {
+        document.body.classList.remove('source-hl-active');
+      }
+      updateSourceHighlightState();
+    }
+
+    // 5. 核心動態高亮邏輯
+    function updateSourceHighlightState() {
+      const body = document.body;
+      const cardA = document.getElementById('source-card-A');
+      const cardB = document.getElementById('source-card-B');
+      const cardC = document.getElementById('source-card-C');
+
+      // 步驟一：徹底清除 body 上所有舊的 hl-active-[題號] class
+      body.classList.remove('hl-active-1a', 'hl-active-1b', 'hl-active-1c', 'hl-active-1d');
+
+      // 步驟二：徹底清除左側資料卡片的發光邊框
+      if (cardA) cardA.classList.remove('source-card-highlight');
+      if (cardB) cardB.classList.remove('source-card-highlight');
+      if (cardC) cardC.classList.remove('source-card-highlight');
+
+      // 步驟三：檢查資料同色開關是否開啟，且當前題目答案是否已揭曉
+      const isSourceHlEnabled = document.getElementById('toggle-source-hl').checked;
+      if (!isSourceHlEnabled || !revealedState[currentTab]) {
+        return;
+      }
+
+      // 步驟四：為 body 加上當前專屬的 hl-active-[題號] class 及對應卡片發光
+      body.classList.add('hl-active-' + currentTab);
+
+      if (currentTab === '1b') {
+        if (cardA) cardA.classList.add('source-card-highlight');
+      } else if (currentTab === '1c') {
+        if (cardB) cardB.classList.add('source-card-highlight');
+      } else if (currentTab === '1d') {
+        if (cardB) cardB.classList.add('source-card-highlight');
+        if (cardC) cardC.classList.add('source-card-highlight');
+      }
+    }
+  </script>
+</body>
+</html>
