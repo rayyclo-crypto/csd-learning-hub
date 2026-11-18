@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>中華基督教會燕京書院 2026-2027 中六公民科 測驗5 - 香港參與「一帶一路」與融入國家發展大局</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Noto Sans TC', sans-serif;
+    }
+
+    /* 三色筆模式動態樣式 */
+    .pen-mode-active .ans-topic {
+      color: #1d4ed8; /* blue-700 */
+      font-weight: 700;
+      background-color: #eff6ff;
+      padding: 1px 4px;
+      border-radius: 4px;
+    }
+    .pen-mode-active .ans-source {
+      color: #111827; /* gray-900 */
+      font-weight: 600;
+      border-bottom: 2px solid #4b5563;
+      padding: 0 2px;
+    }
+    .pen-mode-active .ans-explain {
+      color: #15803d; /* green-700 */
+      font-weight: 500;
+      background-color: #f0fdf4;
+      padding: 1px 4px;
+      border-radius: 4px;
+    }
+
+    /* 單題動態一對一資料高亮 (嚴格透過 body class 控制，預設隱藏) */
+    .source-hl-active.hl-active-1b .pair-amber {
+      background-color: #fef3c7; /* amber-100 */
+      border-bottom: 2px solid #f59e0b;
+      color: #78350f;
+      font-weight: 600;
+      padding: 1px 4px;
+      border-radius: 4px;
+      transition: all 0.25s ease;
+    }
+    .source-hl-active.hl-active-1b .pair-teal {
+      background-color: #ccfbf1; /* teal-100 */
+      border-bottom: 2px solid #14b8a6;
+      color: #134e4a;
+      font-weight: 600;
+      padding: 1px 4px;
+      border-radius: 4px;
+      transition: all 0.25s ease;
+    }
+
+    .source-hl-active.hl-active-1d .pair-purple {
+      background-color: #f3e8ff; /* purple-100 */
+      border-bottom: 2px solid #a855f7;
+      color: #581c87;
+      font-weight: 600;
+      padding: 1px 4px;
+      border-radius: 4px;
+      transition: all 0.25s ease;
+    }
+    .source-hl-active.hl-active-1d .pair-rose {
+      background-color: #ffe4e6; /* rose-100 */
+      border-bottom: 2px solid #f43f5e;
+      color: #881337;
+      font-weight: 600;
+      padding: 1px 4px;
+      border-radius: 4px;
+      transition: all 0.25s ease;
+    }
+    .source-hl-active.hl-active-1d .pair-sky {
+      background-color: #e0f2fe; /* sky-100 */
+      border-bottom: 2px solid #0284c7;
+      color: #0c4a6e;
+      font-weight: 600;
+      padding: 1px 4px;
+      border-radius: 4px;
+      transition: all 0.25s ease;
+    }
+    /* 1d 就你所知段落專屬高亮 (無左側資料對應) */
+    .source-hl-active.hl-active-1d .own-knowledge-hl {
+      background-color: #fef9c3; /* yellow-100 */
+      border-bottom: 2px dashed #ca8a04;
+      color: #713f12;
+      font-weight: 600;
+      padding: 1px 4px;
+      border-radius: 4px;
+    }
+
+    /* 左側資料卡片發光效果 */
+    .source-card-highlight {
+      border-color: #3b82f6 !important;
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.22);
+      background-color: #ffffff !important;
+    }
+
+    /* 自訂捲軸 */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased min-h-screen flex flex-col source-hl-active">
+
+  <!-- 頂部頁頭 (Header) -->
+  <header class="bg-gradient-to-r from-[#1e3a8a] to-[#3b82f6] border-b-4 border-blue-800 text-white shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 py-5 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+      <!-- 左側標題與標籤 -->
+      <div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="bg-yellow-400 text-blue-900 text-xs font-bold px-2.5 py-1 rounded-full uppercase tracking-wide shadow-sm">
+            <i class="fa-solid fa-graduation-cap mr-1"></i>HKDSE 公民與社會發展科
+          </span>
+          <span class="bg-blue-900/60 text-blue-100 text-xs px-2.5 py-0.5 rounded-full border border-blue-400/30">#多項選擇題</span>
+          <span class="bg-blue-900/60 text-blue-100 text-xs px-2.5 py-0.5 rounded-full border border-blue-400/30">#資料回應題</span>
+          <span class="bg-blue-900/60 text-blue-100 text-xs px-2.5 py-0.5 rounded-full border border-blue-400/30">#一帶一路</span>
+          <span class="bg-blue-900/60 text-blue-100 text-xs px-2.5 py-0.5 rounded-full border border-blue-400/30">#一國兩制</span>
+          <span class="bg-blue-900/60 text-blue-100 text-xs px-2.5 py-0.5 rounded-full border border-blue-400/30">#融入國家發展大局</span>
+        </div>
+        <h1 class="text-2xl font-bold mt-2 tracking-tight">
+          中華基督教會燕京書院 2026至2027年度 中六 公民與社會發展科 測驗5 - 香港參與「一帶一路」與融入國家發展大局
+        </h1>
+        <p class="text-blue-100 text-sm mt-1">
+          <i class="fa-solid fa-book-open mr-1.5"></i>主題二：改革開放以來的國家 ｜ 課題2：國家的發展與香港融入國家發展大局（S6 CS-Quiz 05）
+        </p>
+      </div>
+
+      <!-- 右側毛玻璃資訊卡 -->
+      <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-lg p-3 text-right text-xs text-white shrink-0 self-end md:self-center shadow-inner">
+        <div class="font-semibold text-yellow-300 text-sm mb-1"><i class="fa-solid fa-clipboard-check mr-1"></i>測驗資訊概覽</div>
+        <p>學年：2026 - 2027 年度（中六級）</p>
+        <p>建議時限：25 分鐘 ｜ 總分：13 分</p>
+        <p class="text-blue-200 mt-0.5">三色筆可視化交互題解系統</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- 主體佈局 (RWD Grid 12欄) -->
+  <main class="max-w-7xl mx-auto px-4 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6 w-full flex-grow">
+
+    <!-- 左側欄位：固定式考卷資料冊 (lg:col-span-5) -->
+    <aside class="lg:col-span-5">
+      <div class="sticky top-6 bg-white rounded-xl shadow-md border border-gray-200 overflow-hidden">
+        <!-- 資料冊頁頭 -->
+        <div class="bg-gray-800 text-white px-4 py-3 flex justify-between items-center">
+          <div class="flex items-center gap-2 font-bold text-sm">
+            <i class="fa-solid fa-file-lines text-yellow-400"></i>
+            <span>考卷資料冊（細閱以下資料）</span>
+          </div>
+          <span class="bg-gray-700 text-xs px-2 py-0.5 rounded text-gray-200 font-medium">共 2 則資料</span>
+        </div>
+
+        <!-- 資料內容捲動區 -->
+        <div class="p-4 space-y-4 max-h-[calc(100vh-160px)] overflow-y-auto text-sm leading-relaxed">
+          
+          <!-- 資料 A -->
+          <div id="source-card-A" class="bg-slate-50 border border-gray-200 rounded-lg p-3.5 hover:border-blue-300 transition-all">
+            <div class="flex items-center justify-between mb-2">
+              <span class="bg-blue-600 text-white text-xs font-bold px-2.5 py-0.5 rounded-md shadow-sm">
+                <i class="fa-solid fa-newspaper mr-1"></i>資料 A
+              </span>
+              <span class="text-xs text-gray-500">取材自 2023 年 1 月的新聞報道</span>
+            </div>
+            <p class="text-gray-700 text-justify">
+              「一帶一路」倡議 (「絲綢之路經濟帶和21世紀海上絲綢之路」)是國家的重要發展策略，主要內容是旨在促進相關國家和地區在「五通」上，包括政策溝通、設施聯通、貿易暢通、資金融通及民心相通的合作。<span class="pair-amber">香港作為「一帶一路」倡議的重要建設節點和首選平台，在國家的支持下，憑藉自身的獨有優勢，積極聯繫內地與其他「一帶一路」地區</span>，不單在<span class="pair-purple">國際項目投融資，更在離岸人民幣業務、專業服務支援和經貿交流合作等各方面發揮互惠共贏的作用</span>。
+            </p>
+          </div>
+
+          <!-- 資料 B -->
+          <div id="source-card-B" class="bg-slate-50 border border-gray-200 rounded-lg p-3.5 hover:border-blue-300 transition-all">
+            <div class="flex items-center justify-between mb-2">
+              <span class="bg-teal-600 text-white text-xs font-bold px-2.5 py-0.5 rounded-md shadow-sm">
+                <i class="fa-solid fa-chart-line mr-1"></i>資料 B
+              </span>
+              <span class="text-xs text-gray-500">取材自 2025 年 7 月的新聞報道</span>
+            </div>
+            <p class="text-gray-700 text-justify mb-2.5">
+              自2013年國家提出「一帶一路」倡議以來，香港作為中國內地與國際接軌的重要橋樑，積極參與其中，取得一系列可觀成績。金融方面，<span class="pair-teal">香港是全球最大離岸人民幣清算中心，處理全球逾七成離岸人民幣支付業務，並發展出綠色債券、伊斯蘭債券等多元化產品體系</span>，<span class="pair-purple">支援共建國家企業融資需求</span>。資本市場方面，<span class="pair-rose">目前已有逾80家東盟企業來港上市，總市值逾百億美元</span>。經貿層面，<span class="pair-teal">香港作為自由港，稅制簡單、法治健全</span>，<span class="pair-rose">成為內地企業「走出去」的重要跳板</span>。教育與文化層面，<span class="pair-teal">香港擁有多所國際認可的大學，普遍採用英語教學</span>，<span class="pair-sky">吸引大量共建國家學生來港升學。香港正發揮中介平台作用，推動中華文化走出去，提升軟實力，強化「民心相通」的功能</span>。
+            </p>
+            <p class="text-gray-700 text-justify">
+              然而，香港參與「一帶一路」面對不少挑戰。例如專業服務雖具國際水平，惟「走出去」意願與實施能力仍不足，未形成制度化推動平台。科技金融應用發展相對滯後，移動支付、區塊鏈、加密資產等新興領域創新乏力，監管制度未能及時到位，影響整體競爭力。2025年全國《政府工作報告》中亦首次明確提出支持香港「深化國際交往合作」，賦予香港更大戰略空間與發展責任，顯示中央對香港角色的高度重視與深切期許。
+            </p>
+          </div>
+
+          <!-- 視覺化概念圖解補充卡 (協助學生理解資料脈絡) -->
+          <div class="bg-gradient-to-br from-blue-50 to-indigo-50 border border-blue-200 rounded-lg p-3.5">
+            <div class="text-xs font-bold text-blue-900 mb-2 flex items-center gap-1.5">
+              <i class="fa-solid fa-diagram-project text-blue-600"></i>
+              <span>資料核心脈絡圖解：「一帶一路」與香港角色</span>
+            </div>
+            <div class="grid grid-cols-3 gap-2 text-center text-xs">
+              <div class="bg-white p-2 rounded border border-blue-100 shadow-sm">
+                <div class="font-bold text-blue-700">背靠祖國</div>
+                <div class="text-gray-600 text-[11px] mt-0.5">中央政策支持<br>深化國際交往合作</div>
+              </div>
+              <div class="bg-blue-600 text-white p-2 rounded shadow-sm flex flex-col justify-center">
+                <div class="font-bold">香港「超級聯繫人」</div>
+                <div class="text-blue-100 text-[11px] mt-0.5">一國兩制獨特優勢</div>
+              </div>
+              <div class="bg-white p-2 rounded border border-blue-100 shadow-sm">
+                <div class="font-bold text-teal-700">聯通世界</div>
+                <div class="text-gray-600 text-[11px] mt-0.5">資金融通・經貿跳板<br>民心相通・專業服務</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </aside>
+
+    <!-- 右側欄位：控制導航列及題目工作區 (lg:col-span-7) -->
+    <section class="lg:col-span-7 space-y-5">
+
+      <!-- 右側控制列與導航 (Control Bar) -->
+      <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-200 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <!-- 左側：題號導航按鈕組 -->
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="text-xs font-bold text-gray-500 mr-1"><i class="fa-solid fa-list-ol mr-1"></i>選擇題目：</span>
+          <div class="inline-flex rounded-lg shadow-sm" role="group">
+            <button type="button" id="btn-tab-1a" onclick="switchTab('1a')" class="tab-btn px-4 py-2 text-sm font-bold rounded-l-lg border border-gray-200 bg-blue-600 text-white transition-all">
+              題 (a) <span class="text-xs font-normal opacity-90">(1分)</span>
+            </button>
+            <button type="button" id="btn-tab-1b" onclick="switchTab('1b')" class="tab-btn px-4 py-2 text-sm font-bold border-t border-b border-gray-200 bg-white text-gray-700 hover:bg-gray-50 transition-all">
+              題 (b) <span class="text-xs font-normal text-gray-500">(4分)</span>
+            </button>
+            <button type="button" id="btn-tab-1d" onclick="switchTab('1d')" class="tab-btn px-4 py-2 text-sm font-bold rounded-r-lg border border-gray-200 bg-white text-gray-700 hover:bg-gray-50 transition-all">
+              題 (d) <span class="text-xs font-normal text-gray-500">(8分)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 右側：動態高亮 Switch 開關群組 -->
+        <div class="flex items-center gap-4 flex-wrap justify-end">
+          <!-- 三色筆 Switch -->
+          <label class="inline-flex items-center cursor-pointer select-none">
+            <input type="checkbox" id="toggle-pen" class="sr-only peer" checked onchange="togglePenMode()">
+            <div class="relative w-11 h-6 bg-gray-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-gradient-to-r peer-checked:from-blue-600 peer-checked:to-green-600"></div>
+            <span class="ms-2 text-xs font-bold text-gray-700"><i class="fa-solid fa-highlighter text-blue-600 mr-1"></i>三色筆解構</span>
+          </label>
+
+          <!-- 資料同色對應 Switch -->
+          <label class="inline-flex items-center cursor-pointer select-none">
+            <input type="checkbox" id="toggle-source-hl" class="sr-only peer" checked onchange="toggleSourceHl()">
+            <div class="relative w-11 h-6 bg-gray-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-gradient-to-r peer-checked:from-amber-500 peer-checked:to-purple-600"></div>
+            <span class="ms-2 text-xs font-bold text-gray-700"><i class="fa-solid fa-link text-amber-600 mr-1"></i>資料同色對應</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- ==================== 題目 (a) 工作區 ==================== -->
+      <div id="panel-1a" class="question-panel bg-white rounded-xl shadow-md border border-gray-200 p-6 space-y-6 pen-mode-active">
+        <!-- 題目頁頭 -->
+        <div class="flex flex-wrap justify-between items-center gap-2 border-b border-gray-100 pb-4">
+          <div class="flex items-center gap-2.5">
+            <span class="bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-1 rounded-md">第 (a) 題</span>
+            <h2 class="text-lg font-bold text-gray-900">多項選擇題：「一帶一路」倡議的內涵</h2>
+          </div>
+          <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm font-semibold">滿分：1 分</span>
+        </div>
+
+        <!-- 題幹區塊 -->
+        <div class="bg-slate-50 p-4 rounded-lg border border-slate-200 text-sm space-y-2.5">
+          <p class="font-bold text-gray-900 text-base">以下哪項有關「一帶一路」倡議的描述是正確的？</p>
+          <ul class="space-y-1.5 text-gray-700 pl-1">
+            <li>(1) 「一帶」主要指海上絲綢之路，「一路」主要指絲綢之路經濟帶。</li>
+            <li>(2) 倡議是中國推動構建人類命運共同體的重要平台之一。</li>
+            <li>(3) 倡議完全由中國出資，參與國家無需投入任何資金。</li>
+            <li>(4) 倡議只涉及亞洲國家。</li>
+          </ul>
+        </div>
+
+        <!-- 選擇題選項按鈕卡片 -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="mc-options-1a">
+          <button type="button" onclick="selectMcOption(this, false)" class="mc-btn text-left border-2 border-gray-200 rounded-xl p-3.5 hover:bg-gray-50 transition-all font-medium text-sm flex items-center justify-between">
+            <span><strong class="mr-2">A.</strong>只有 (1) 及 (2)</span>
+            <span class="mc-icon hidden"></span>
+          </button>
+          <button type="button" onclick="selectMcOption(this, false)" class="mc-btn text-left border-2 border-gray-200 rounded-xl p-3.5 hover:bg-gray-50 transition-all font-medium text-sm flex items-center justify-between">
+            <span><strong class="mr-2">B.</strong>只有 (3) 及 (4)</span>
+            <span class="mc-icon hidden"></span>
+          </button>
+          <button type="button" onclick="selectMcOption(this, false)" class="mc-btn text-left border-2 border-gray-200 rounded-xl p-3.5 hover:bg-gray-50 transition-all font-medium text-sm flex items-center justify-between">
+            <span><strong class="mr-2">C.</strong>只有 (1)、(3) 及 (4)</span>
+            <span class="mc-icon hidden"></span>
+          </button>
+          <button type="button" onclick="selectMcOption(this, false)" class="mc-btn text-left border-2 border-gray-200 rounded-xl p-3.5 hover:bg-gray-50 transition-all font-medium text-sm flex items-center justify-between">
+            <span><strong class="mr-2">D.</strong>(1)、(2)、(3) 及 (4)</span>
+            <span class="mc-icon hidden"></span>
+          </button>
+        </div>
+
+        <!-- 思考提示按鈕 -->
+        <div id="reveal-btn-wrap-1a" class="pt-2">
+          <button type="button" onclick="revealAns('1a')" class="w-full py-3 px-5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+            <i class="fa-solid fa-lightbulb text-yellow-300"></i>
+            <span>我已思考完畢，查看正確答案與名師逐項解析</span>
+          </button>
+        </div>
+
+        <!-- 答案與深度解析區 (預設隱藏) -->
+        <div id="ans-area-1a" class="hidden space-y-5 pt-2 border-t border-gray-200">
+          <!-- 綠色正確答案與逐項解析框 -->
+          <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-4 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="bg-emerald-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+                <i class="fa-solid fa-check-circle mr-1"></i>正確選項：(2)（擬題選項勘誤提示）
+              </span>
+              <span class="text-xs text-emerald-800 font-semibold">考點辨析：概念正誤判斷</span>
+            </div>
+            <p class="text-sm text-emerald-950 font-medium">
+              <strong>逐項陳述正誤拆解：</strong>（註：原題選項 A 至 D 印刷時出現組合誤植，以下為各陳述的嚴謹學科判定）
+            </p>
+            <ul class="space-y-2 text-sm text-gray-800">
+              <li class="flex items-start gap-2 bg-white/80 p-2.5 rounded-lg border border-red-200">
+                <span class="text-red-600 font-bold text-base leading-none mt-0.5">✗</span>
+                <div><strong>陳述 (1) 錯誤：</strong>概念左右對調！根據資料 A，<strong>「一帶」</strong>是指「絲綢之路經濟帶」，而<strong>「一路」</strong>才是指「21世紀海上絲綢之路」。</div>
+              </li>
+              <li class="flex items-start gap-2 bg-white/90 p-2.5 rounded-lg border border-emerald-300">
+                <span class="text-emerald-600 font-bold text-base leading-none mt-0.5">✓</span>
+                <div><strong>陳述 (2) 正確：</strong>「一帶一路」倡議秉持「共商共建共享」原則，促進沿線國家和地區互利共贏，是中國推動構建<strong>人類命運共同體</strong>的重要實踐平台。</div>
+              </li>
+              <li class="flex items-start gap-2 bg-white/80 p-2.5 rounded-lg border border-red-200">
+                <span class="text-red-600 font-bold text-base leading-none mt-0.5">✗</span>
+                <div><strong>陳述 (3) 錯誤：</strong>倡議強調「共商共建共享」的多邊合作融資機制（如透過亞投行、絲路基金及國際商業資本共同參與），並非完全由中國單方面出資。</div>
+              </li>
+              <li class="flex items-start gap-2 bg-white/80 p-2.5 rounded-lg border border-red-200">
+                <span class="text-red-600 font-bold text-base leading-none mt-0.5">✗</span>
+                <div><strong>陳述 (4) 錯誤：</strong>倡議以亞歐大陸為主軸，但屬於開放包容的國際合作網絡，已延伸至<strong>非洲、拉丁美洲及大洋洲</strong>等逾 150 個國家和國際組織，並非只限亞洲。</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 延伸教學模塊：核心概念 -->
+          <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 space-y-1.5">
+            <h3 class="font-bold text-amber-900 text-sm flex items-center gap-1.5">
+              <span>🔍 核心概念：國家的全方位外交與「一帶一路」內涵</span>
+            </h3>
+            <p class="text-xs text-amber-900 leading-relaxed">
+              根據《公民與社會發展科課程及評估指引》主題二，「一帶一路」全稱為「絲綢之路經濟帶」和「21世紀海上絲綢之路」，核心合作重點為<strong>「五通」</strong>（政策溝通、設施聯通、貿易暢通、資金融通、民心相通），體現國家「和平發展、合作共贏」的全方位外交理念。
+            </p>
+          </div>
+
+          <!-- 延伸教學模塊：延伸預測 -->
+          <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 space-y-1.5">
+            <h3 class="font-bold text-blue-900 text-sm flex items-center gap-1.5">
+              <span>🚀 延伸預測：DSE 選擇題常見「偷換概念」陷阱</span>
+            </h3>
+            <p class="text-xs text-blue-900 leading-relaxed">
+              歷屆 DSE 公民科選擇題極常以<strong>「絕對化字眼」</strong>（如「完全由中國出資」、「只涉及亞洲」）及<strong>「概念對調」</strong>（將「一帶」與「一路」定義互換）設置干擾項。同學温習時務必熟記「五通」名稱、亞投行（AIIB）的角色，以及倡議的跨洲際開放性。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 題目 (b) 工作區 ==================== -->
+      <div id="panel-1b" class="question-panel hidden bg-white rounded-xl shadow-md border border-gray-200 p-6 space-y-6 pen-mode-active">
+        <!-- 題目頁頭 -->
+        <div class="flex flex-wrap justify-between items-center gap-2 border-b border-gray-100 pb-4">
+          <div class="flex items-center gap-2.5">
+            <span class="bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-1 rounded-md">第 (b) 題</span>
+            <h2 class="text-lg font-bold text-gray-900">資料論證題：「一國兩制」賦予香港的獨特優勢</h2>
+          </div>
+          <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm font-semibold">滿分：4 分</span>
+        </div>
+
+        <!-- 題幹區塊 -->
+        <div class="bg-slate-50 p-4 rounded-lg border border-slate-200 text-sm">
+          <p class="font-bold text-gray-900 text-base">參考資料 A 及 B，「一國兩制」如何讓香港在參與「一帶一路」時擁有優勢？解釋你的答案。（4分）</p>
+          <p class="text-xs text-gray-500 mt-1.5"><i class="fa-solid fa-compass mr-1"></i>拆題策略：緊扣「一國」（國家政策支持、背靠祖國）與「兩制」（資本主義制度、普通法、自由港、低稅制、兩文三語）兩個維度作答，每點 2 分。</p>
+        </div>
+
+        <!-- 思考提示按鈕 -->
+        <div id="reveal-btn-wrap-1b" class="pt-2">
+          <button type="button" onclick="revealAns('1b')" class="w-full py-3 px-5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+            <i class="fa-solid fa-lightbulb text-yellow-300"></i>
+            <span>我已思考完畢，查看三色筆示範答案與資料定位</span>
+          </button>
+        </div>
+
+        <!-- 答案與深度解析區 (預設隱藏) -->
+        <div id="ans-area-1b" class="hidden space-y-5 pt-2 border-t border-gray-200">
+          
+          <!-- 三色筆 + 同色資料對應圖例 -->
+          <div class="bg-slate-100 rounded-lg p-3 flex flex-wrap items-center justify-between gap-2 text-xs border border-slate-200">
+            <div class="flex items-center gap-3 flex-wrap">
+              <span class="font-bold text-gray-700">三色筆圖例：</span>
+              <span class="text-blue-700 font-bold bg-blue-50 px-2 py-0.5 rounded border border-blue-200">藍字：主題句 (論點)</span>
+              <span class="text-gray-900 font-semibold border-b-2 border-gray-600 px-1">黑字：引用資料 (證據)</span>
+              <span class="text-green-700 font-medium bg-green-50 px-2 py-0.5 rounded border border-green-200">綠字：推論解釋 (緊扣題旨)</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-gray-500">資料對應色：</span>
+              <span class="bg-amber-100 text-amber-900 border-b-2 border-amber-500 px-1.5 py-0.5 rounded font-semibold">資料A (一國優勢)</span>
+              <span class="bg-teal-100 text-teal-900 border-b-2 border-teal-500 px-1.5 py-0.5 rounded font-semibold">資料B (兩制優勢)</span>
+            </div>
+          </div>
+
+          <!-- 論點一：虛線框 -->
+          <div class="border border-dashed border-gray-300 bg-slate-50/60 rounded-xl p-4 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-blue-800 bg-blue-100 px-2 py-0.5 rounded">論點一：「一國」之利 — 國家戰略定位與政策支持（2分）</span>
+              <span class="text-xs text-gray-400">對應資料 A</span>
+            </div>
+            <p class="text-sm leading-relaxed text-gray-800">
+              <span class="ans-topic">首先，在「一國」原則下，香港獲得國家明確的戰略定位與政策支持，成為內地與沿線地區的「超級聯繫人」。</span>
+              <span class="ans-source pair-amber">根據資料 A，香港被國家定位為「一帶一路」倡議的重要建設節點和首選平台，在國家的支持下，積極聯繫內地與其他「一帶一路」地區。</span>
+              <span class="ans-explain">由於香港是國家不可分離的一部分，中央政府在國家發展大局中賦予香港先行先試的政策優勢，使香港能背靠龐大的內地市場與企業資源，同時將內地資金與項目引向國際，這種獨特的國家級政策紅利是其他非中國城市難以取代的。</span>
+            </p>
+          </div>
+
+          <!-- 論點二：虛線框 -->
+          <div class="border border-dashed border-gray-300 bg-slate-50/60 rounded-xl p-4 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-teal-800 bg-teal-100 px-2 py-0.5 rounded">論點二：「兩制」之便 — 實行與國際接軌的制度與專業優勢（2分）</span>
+              <span class="text-xs text-gray-400">對應資料 B</span>
+            </div>
+            <p class="text-sm leading-relaxed text-gray-800">
+              <span class="ans-topic">其次，在「兩制」安排下，香港保留資本主義制度及與國際接軌的法律、金融與教育體系，具備高度國際化優勢。</span>
+              <span class="ans-source pair-teal">根據資料 B，香港作為自由港，稅制簡單、法治健全，同時是全球最大離岸人民幣清算中心（處理全球逾七成離岸人民幣支付業務），並擁有多所國際認可、普遍採用英語教學的大學。</span>
+              <span class="ans-explain">這些「兩制」下的制度特色，讓海外投資者及共建國家企業對香港的資金自由流動與普通法合約保障充滿信心，降低跨境投融資的交易成本與風險，令香港得以充分發揮聯通內外的高端金融與專業服務功能。</span>
+            </p>
+          </div>
+
+          <!-- 延伸教學模塊：核心評分標準 -->
+          <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 space-y-2">
+            <h3 class="font-bold text-amber-900 text-sm flex items-center gap-1.5">
+              <span>🔍 核心評分標準（4分題給分準則）</span>
+            </h3>
+            <div class="overflow-x-auto">
+              <table class="w-full text-xs text-left border-collapse">
+                <thead>
+                  <tr class="bg-amber-100/80 text-amber-950 border-b border-amber-300">
+                    <th class="p-2 font-bold">分數等級</th>
+                    <th class="p-2 font-bold">表現要求</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-amber-200 text-amber-900">
+                  <tr>
+                    <td class="p-2 font-bold whitespace-nowrap">3 - 4 分</td>
+                    <td class="p-2">能清晰從<strong>「一國」</strong>（國家支持/建設節點）及<strong>「兩制」</strong>（自由港/法治/離岸人民幣/英語教育）兩個層面切入，準確引用資料 A 及 B 並作出合乎邏輯的推論。</td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-bold whitespace-nowrap">1 - 2 分</td>
+                    <td class="p-2">僅能指出香港的優勢（如低稅制、離岸人民幣），但未能緊扣「一國兩制」的制度根源作推論，或只單方面引用一則資料。</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 延伸教學模塊：延伸預測 -->
+          <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 space-y-1.5">
+            <h3 class="font-bold text-blue-900 text-sm flex items-center gap-1.5">
+              <span>🚀 延伸預測：緊扣 2026 DSE 真題趨勢的變式考法</span>
+            </h3>
+            <p class="text-xs text-blue-900 leading-relaxed">
+              參考 <strong>2026 年 DSE 公民科第 1(e) 題</strong>（「解釋為何『一國兩制』可以令香港保持繁榮和穩定」），考評局極重視學生能否將「一國兩制」拆解為<strong>「背靠祖國（一國之本）」</strong>與<strong>「聯通世界（兩制之利）」</strong>兩大支柱。未來題目可能結合<strong>資料 B 後半段的挑戰</strong>，提問：「香港在發揮『一帶一路』超級聯繫人角色時正面對哪些挑戰？政府可如何應對？」（如加快金融科技立法與監管、建立專業服務走出去平台）。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 題目 (d) 工作區 ==================== -->
+      <div id="panel-1d" class="question-panel hidden bg-white rounded-xl shadow-md border border-gray-200 p-6 space-y-6 pen-mode-active">
+        <!-- 題目頁頭 -->
+        <div class="flex flex-wrap justify-between items-center gap-2 border-b border-gray-100 pb-4">
+          <div class="flex items-center gap-2.5">
+            <span class="bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-1 rounded-md">第 (d) 題</span>
+            <h2 class="text-lg font-bold text-gray-900">長題目論述：香港參與「一帶一路」對國家發展的貢獻</h2>
+          </div>
+          <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm font-semibold">滿分：8 分</span>
+        </div>
+
+        <!-- 題幹區塊 -->
+        <div class="bg-slate-50 p-4 rounded-lg border border-slate-200 text-sm">
+          <p class="font-bold text-gray-900 text-base">「香港參與『一帶一路』有助國家發展。」參考所提供的資料及就你所知，解釋這個看法。（8分）</p>
+          <p class="text-xs text-gray-500 mt-1.5"><i class="fa-solid fa-compass mr-1"></i>拆題策略：8 分題通常需具備 <strong>4 個具深度的論點</strong>（每點 2 分），必須<strong>兼顧「參考資料」（資料 A 及 B）與「就你所知」</strong>（如國家「十四五」規劃、人民幣國際化、高質量共建「一帶一路」八項行動、涉外法治/仲裁中心等），並從金融、經貿、文化外交及高質量發展等多維度論證。</p>
+        </div>
+
+        <!-- 思考提示按鈕 -->
+        <div id="reveal-btn-wrap-1d" class="pt-2">
+          <button type="button" onclick="revealAns('1d')" class="w-full py-3 px-5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+            <i class="fa-solid fa-lightbulb text-yellow-300"></i>
+            <span>我已思考完畢，查看 8 分滿分三色筆範文與就你所知拓展</span>
+          </button>
+        </div>
+
+        <!-- 答案與深度解析區 (預設隱藏) -->
+        <div id="ans-area-1d" class="hidden space-y-5 pt-2 border-t border-gray-200">
+          
+          <!-- 三色筆 + 同色資料對應圖例 -->
+          <div class="bg-slate-100 rounded-lg p-3 flex flex-wrap items-center justify-between gap-2 text-xs border border-slate-200">
+            <div class="flex items-center gap-2.5 flex-wrap">
+              <span class="font-bold text-gray-700">三色筆：</span>
+              <span class="text-blue-700 font-bold bg-blue-50 px-2 py-0.5 rounded border border-blue-200">藍字：主題句</span>
+              <span class="text-gray-900 font-semibold border-b-2 border-gray-600 px-1">黑字：資料/史實</span>
+              <span class="text-green-700 font-medium bg-green-50 px-2 py-0.5 rounded border border-green-200">綠字：推論解釋</span>
+            </div>
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="bg-purple-100 text-purple-900 border-b-2 border-purple-500 px-1.5 py-0.5 rounded font-semibold">資料A&B (金融)</span>
+              <span class="bg-rose-100 text-rose-900 border-b-2 border-rose-500 px-1.5 py-0.5 rounded font-semibold">資料B (經貿)</span>
+              <span class="bg-sky-100 text-sky-900 border-b-2 border-sky-500 px-1.5 py-0.5 rounded font-semibold">資料B (文化)</span>
+              <span class="bg-yellow-100 text-yellow-900 border-b-2 border-dashed border-yellow-600 px-1.5 py-0.5 rounded font-semibold">就你所知</span>
+            </div>
+          </div>
+
+          <!-- 論點一：資金融通與人民幣國際化 (參考資料 A & B) -->
+          <div class="border border-dashed border-gray-300 bg-slate-50/60 rounded-xl p-4 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-purple-800 bg-purple-100 px-2 py-0.5 rounded">論點一（金融層面）：推動「資金融通」與人民幣國際化（2分）</span>
+              <span class="text-xs text-gray-400">參考資料 A 及 B</span>
+            </div>
+            <p class="text-sm leading-relaxed text-gray-800">
+              <span class="ans-topic">首先，香港憑藉國際金融中心地位，為「一帶一路」項目提供多元融資渠道，並助力國家推進人民幣國際化。</span>
+              <span class="ans-source pair-purple">根據資料 A 及 B，香港在國際項目投融資及離岸人民幣業務方面發揮作用，不僅處理全球逾七成離岸人民幣支付業務，更發展出綠色債券、伊斯蘭債券等多元化產品體系，支援共建國家企業融資需求。</span>
+              <span class="ans-explain">大型基建項目往往需要龐大且長期的資金支持，香港能吸引國際資本流向沿線基建，減輕國家單獨承擔資金的壓力；同時透過離岸人民幣結算與發債，擴大人民幣在國際貿易與投資中的使用範圍，提升國家的金融話語權與經濟實力。</span>
+            </p>
+          </div>
+
+          <!-- 論點二：貿易暢通與雙向開放跳板 (參考資料 B) -->
+          <div class="border border-dashed border-gray-300 bg-slate-50/60 rounded-xl p-4 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-rose-800 bg-rose-100 px-2 py-0.5 rounded">論點二（經貿層面）：促進「貿易暢通」，協助企業「走出去」與「引進來」（2分）</span>
+              <span class="text-xs text-gray-400">參考資料 B</span>
+            </div>
+            <p class="text-sm leading-relaxed text-gray-800">
+              <span class="ans-topic">其次，香港作為雙向開放的橋樑，協助內地企業拓展海外市場，同時吸引外資進入國家經濟體系。</span>
+              <span class="ans-source pair-rose">根據資料 B，香港成為內地企業「走出去」的重要跳板，而資本市場方面已有逾 80 家東盟企業來港上市，總市值逾百億美元。</span>
+              <span class="ans-explain">內地企業可藉助香港的商貿網絡與國際標準對接沿線新興市場，開拓多元出口以應對單一市場風險；而東盟等沿線優質企業來港上市，亦強化了中國資本市場與周邊經濟體的互聯互通，帶動國家高水平對外開放與區域經濟協同發展。</span>
+            </p>
+          </div>
+
+          <!-- 論點三：民心相通與提升國家文化軟實力 (參考資料 B) -->
+          <div class="border border-dashed border-gray-300 bg-slate-50/60 rounded-xl p-4 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-sky-800 bg-sky-100 px-2 py-0.5 rounded">論點三（文化與人文層面）：促進「民心相通」，講好中國故事（2分）</span>
+              <span class="text-xs text-gray-400">參考資料 B</span>
+            </div>
+            <p class="text-sm leading-relaxed text-gray-800">
+              <span class="ans-topic">第三，香港發揮中西文化交流中心的作用，促進沿線地區「民心相通」並提升國家軟實力。</span>
+              <span class="ans-source pair-sky">根據資料 B，香港憑藉國際認可的大學及英語教學環境，吸引大量共建國家學生來港升學，並發揮中介平台作用，推動中華文化走出去，提升軟實力，強化「民心相通」的功能。</span>
+              <span class="ans-explain">當共建國家青年在港留學並親身體驗中國現代化發展與中華文化魅力後，有助消弭國際社會對中國的誤解與偏見，為國家培育「知華、友華」的國際人才，營造和諧友好的周邊外交環境，奠定「一帶一路」長遠合作的民意基礎。</span>
+            </p>
+          </div>
+
+          <!-- 論點四：高端專業服務與涉外法治保障 (就你所知) -->
+          <div class="border border-dashed border-amber-400 bg-amber-50/30 rounded-xl p-4 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-yellow-900 bg-yellow-200 px-2 py-0.5 rounded">論點四（制度與專業服務層面）：提供涉外法律仲裁與高質量發展支援（2分）</span>
+              <span class="text-xs font-semibold text-yellow-800"><i class="fa-solid fa-brain mr-1"></i>就你所知</span>
+            </div>
+            <p class="text-sm leading-relaxed text-gray-800">
+              <span class="ans-topic">最後，香港具備世界級的法律仲裁及高端專業服務，為國家高質量共建「一帶一路」保駕護航。</span>
+              <span class="ans-source own-knowledge-hl">就我所知，香港是亞太區國際法律及爭議解決服務中心（例如國際調解院總部落戶香港），並擁有大量熟悉國際規則的會計、建築工程及風險管理專才。</span>
+              <span class="ans-explain">內地企業在「一帶一路」沿線投資基建時，常面對不同國家的法律制度差異與商業糾紛風險；香港提供的普通法合約架構、國際仲裁及項目風險評估服務，能有效保障國家海外資產安全與項目合規運作，推動國家從「基建硬聯通」邁向「規則標準軟聯通」的高質量發展。</span>
+            </p>
+          </div>
+
+          <!-- 延伸教學模塊：核心評分標準 -->
+          <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 space-y-2">
+            <h3 class="font-bold text-amber-900 text-sm flex items-center gap-1.5">
+              <span>🔍 核心評分標準（DSE 8分論述題最高分表現要求）</span>
+            </h3>
+            <div class="overflow-x-auto">
+              <table class="w-full text-xs text-left border-collapse">
+                <thead>
+                  <tr class="bg-amber-100/80 text-amber-950 border-b border-amber-300">
+                    <th class="p-2 font-bold">分數</th>
+                    <th class="p-2 font-bold">評核表現指標</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-amber-200 text-amber-900">
+                  <tr>
+                    <td class="p-2 font-bold whitespace-nowrap">7 - 8 分</td>
+                    <td class="p-2">緊扣題旨，從<strong>多角度（如金融、經貿、文化外交、專業法治）</strong>深入論證香港如何促進國家發展；<strong>善用資料 A 及 B 的具體數據與事實</strong>，並能自然結合<strong>「就你所知」</strong>（如人民幣國際化、國際調解院/仲裁服務、十四五規劃定位等）作高層次闡述。</td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-bold whitespace-nowrap">5 - 6 分</td>
+                    <td class="p-2">能提出 3 個清晰論點並結合資料解釋，惟「就你所知」的延伸較為表面，或論證未能緊扣對「國家整體發展」的長遠意義。</td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-bold whitespace-nowrap">3 - 4 分</td>
+                    <td class="p-2">僅能複述資料中香港的成績，缺乏對「如何助益國家」的因果推論，或完全忽略「就你所知」部分（最高只得 5-6 分封頂）。</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 延伸教學模塊：延伸預測 -->
+          <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 space-y-1.5">
+            <h3 class="font-bold text-blue-900 text-sm flex items-center gap-1.5">
+              <span>🚀 延伸預測：課程指引與近年 DSE 命題方向</span>
+            </h3>
+            <p class="text-xs text-blue-900 leading-relaxed">
+              1. <strong>雙向互動視角：</strong>DSE 既會考「香港如何貢獻國家」（本題），亦常反過來考「國家發展規劃（如『一帶一路』、粵港澳大灣區、CEPA）如何為香港帶來發展機遇」（參考 2026 DSE 第 2e 題）。<br>
+              2. <strong>跨課題綜合：</strong>未來試題可能將<strong>「一帶一路」</strong>與主題三<strong>「可持續發展」</strong>結合（例如資料 B 提及的<strong>「綠色債券」</strong>及綠色絲綢之路），要求學生分析香港如何協助國家及沿線發展中國家實現綠色轉型與應對氣候變化。
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- 頁腳 (Footer) -->
+  <footer class="bg-gray-900 text-gray-400 py-4 border-t border-gray-800 text-center text-xs mt-auto">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-2">
+      <span>© 2026-2027 中華基督教會燕京書院 ｜ 高中公民與社會發展科 數位化互動題解系統</span>
+      <span class="text-gray-500">依據《公民與社會發展科課程及評估指引（中四至中六）》編製</span>
+    </div>
+  </footer>
+
+  <!-- JavaScript 互動邏輯 -->
+  <script>
+    // 記錄每題答案是否已揭曉
+    const revealedState = {
+      '1a': false,
+      '1b': false,
+      '1d': false
+    };
+
+    let currentTab = '1a';
+
+    // 1. 切換題目 Tab
+    function switchTab(tabId) {
+      currentTab = tabId;
+
+      // 隱藏所有題目面板，顯示目標面板
+      document.querySelectorAll('.question-panel').forEach(panel => {
+        panel.classList.add('hidden');
+      });
+      const targetPanel = document.getElementById('panel-' + tabId);
+      if (targetPanel) {
+        targetPanel.classList.remove('hidden');
+      }
+
+      // 更新導航按鈕外觀
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('bg-blue-600', 'text-white');
+        btn.classList.add('bg-white', 'text-gray-700', 'hover:bg-gray-50');
+        const subSpan = btn.querySelector('span');
+        if (subSpan) {
+          subSpan.classList.remove('opacity-90', 'text-white');
+          subSpan.classList.add('text-gray-500');
+        }
+      });
+
+      const activeBtn = document.getElementById('btn-tab-' + tabId);
+      if (activeBtn) {
+        activeBtn.classList.remove('bg-white', 'text-gray-700', 'hover:bg-gray-50');
+        activeBtn.classList.add('bg-blue-600', 'text-white');
+        const activeSub = activeBtn.querySelector('span');
+        if (activeSub) {
+          activeSub.classList.remove('text-gray-500');
+          activeSub.classList.add('opacity-90');
+        }
+      }
+
+      // 呼叫更新左側資料高亮狀態
+      updateSourceHighlightState();
+    }
+
+    // 2. 揭曉答案與解析
+    function revealAns(tabId) {
+      revealedState[tabId] = true;
+
+      const wrapBtn = document.getElementById('reveal-btn-wrap-' + tabId);
+      const ansArea = document.getElementById('ans-area-' + tabId);
+
+      if (wrapBtn) wrapBtn.classList.add('hidden');
+      if (ansArea) ansArea.classList.remove('hidden');
+
+      // 呼叫更新左側資料高亮狀態
+      updateSourceHighlightState();
+    }
+
+    // 選擇題按鈕點擊互動
+    function selectMcOption(btnEl, isCorrect) {
+      const container = document.getElementById('mc-options-1a');
+      container.querySelectorAll('.mc-btn').forEach(b => {
+        b.classList.remove('border-green-500', 'bg-green-50/50', 'text-green-800', 'border-red-400', 'bg-red-50/50', 'text-red-800');
+        b.classList.add('border-gray-200');
+        const icon = b.querySelector('.mc-icon');
+        if (icon) {
+          icon.classList.add('hidden');
+          icon.innerHTML = '';
+        }
+      });
+
+      btnEl.classList.remove('border-gray-200');
+      const iconSpan = btnEl.querySelector('.mc-icon');
+      iconSpan.classList.remove('hidden');
+
+      if (isCorrect) {
+        btnEl.classList.add('border-green-500', 'bg-green-50/50', 'text-green-800');
+        iconSpan.innerHTML = '<i class="fa-solid fa-circle-check text-green-600 text-base"></i>';
+      } else {
+        btnEl.classList.add('border-red-400', 'bg-red-50/50', 'text-red-800');
+        iconSpan.innerHTML = '<i class="fa-solid fa-circle-xmark text-red-500 text-base"></i>';
+      }
+    }
+
+    // 3. 切換三色筆模式
+    function togglePenMode() {
+      const isChecked = document.getElementById('toggle-pen').checked;
+      document.querySelectorAll('.question-panel').forEach(panel => {
+        if (isChecked) {
+          panel.classList.add('pen-mode-active');
+        } else {
+          panel.classList.remove('pen-mode-active');
+        }
+      });
+    }
+
+    // 4. 切換資料同色對應高亮開關
+    function toggleSourceHl() {
+      const isChecked = document.getElementById('toggle-source-hl').checked;
+      if (isChecked) {
+        document.body.classList.add('source-hl-active');
+      } else {
+        document.body.classList.remove('source-hl-active');
+      }
+      updateSourceHighlightState();
+    }
+
+    // 5. 核心動態高亮邏輯
+    function updateSourceHighlightState() {
+      const body = document.body;
+      const cardA = document.getElementById('source-card-A');
+      const cardB = document.getElementById('source-card-B');
+
+      // 步驟一：徹底清除 body 上所有舊的 hl-active-[題號] class
+      body.classList.remove('hl-active-1a', 'hl-active-1b', 'hl-active-1d');
+
+      // 步驟二：徹底清除左側資料卡片的發光邊框
+      if (cardA) cardA.classList.remove('source-card-highlight');
+      if (cardB) cardB.classList.remove('source-card-highlight');
+
+      // 步驟三：檢查資料同色開關是否開啟，且當前題目答案是否已揭曉
+      const isSourceHlEnabled = document.getElementById('toggle-source-hl').checked;
+      if (!isSourceHlEnabled || !revealedState[currentTab]) {
+        return;
+      }
+
+      // 步驟四：為 body 加上當前專屬的 hl-active-[題號] class 及對應卡片發光
+      body.classList.add('hl-active-' + currentTab);
+
+      if (currentTab === '1b' || currentTab === '1d') {
+        if (cardA) cardA.classList.add('source-card-highlight');
+        if (cardB) cardB.classList.add('source-card-highlight');
+      }
+    }
+  </script>
+</body>
+</html>
