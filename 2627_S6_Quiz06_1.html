@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>中華基督教會燕京書院 2026-2027 中六公民科 S6 CS-Quiz 06 - 香港多元文化與弘揚中華文化</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Noto Sans TC', sans-serif;
+    }
+
+    /* 三色筆模式動態切換 (預設開啟) */
+    .pen-mode-active .ans-topic {
+      color: #1d4ed8; /* 藍字：主題句 */
+      font-weight: 700;
+      background-color: #eff6ff;
+      padding: 1px 4px;
+      border-radius: 4px;
+    }
+    .pen-mode-active .ans-source {
+      color: #111827; /* 黑字：引用資料 */
+      font-weight: 600;
+    }
+    .pen-mode-active .ans-explain {
+      color: #15803d; /* 綠字：推論解釋 */
+      font-weight: 500;
+    }
+
+    /* 關閉三色筆模式時恢復純淨排版 */
+    body:not(.pen-mode-active) .ans-topic,
+    body:not(.pen-mode-active) .ans-source,
+    body:not(.pen-mode-active) .ans-explain {
+      color: #1f2937;
+      font-weight: 400;
+      background-color: transparent !important;
+      padding: 0;
+    }
+
+    /* 單題動態一對一資料同色高亮 (僅在 source-hl-active 且對應題號已揭曉時啟動) */
+    /* 1c 題高亮規則 */
+    .source-hl-active.hl-active-1c .pair-1c-amber {
+      background-color: #fef3c7;
+      border-bottom: 2px solid #f59e0b;
+      padding: 1px 3px;
+      border-radius: 3px;
+      transition: all 0.3s ease;
+    }
+    .source-hl-active.hl-active-1c .pair-1c-teal {
+      background-color: #ccfbf1;
+      border-bottom: 2px solid #14b8a6;
+      padding: 1px 3px;
+      border-radius: 3px;
+      transition: all 0.3s ease;
+    }
+
+    /* 1d 題高亮規則 */
+    .source-hl-active.hl-active-1d .pair-1d-purple {
+      background-color: #f3e8ff;
+      border-bottom: 2px solid #a855f7;
+      padding: 1px 3px;
+      border-radius: 3px;
+      transition: all 0.3s ease;
+    }
+    .source-hl-active.hl-active-1d .pair-1d-rose {
+      background-color: #ffe4e6;
+      border-bottom: 2px solid #f43f5e;
+      padding: 1px 3px;
+      border-radius: 3px;
+      transition: all 0.3s ease;
+    }
+    .source-hl-active.hl-active-1d .pair-1d-blue {
+      background-color: #dbeafe;
+      border-bottom: 2px solid #3b82f6;
+      padding: 1px 3px;
+      border-radius: 3px;
+      transition: all 0.3s ease;
+    }
+    /* 1d 個人知識專屬高亮 (右側顯示) */
+    .source-hl-active.hl-active-1d .pair-1d-own {
+      background-color: #fef9c3;
+      border-bottom: 2px dashed #ca8a04;
+      padding: 1px 3px;
+      border-radius: 3px;
+    }
+
+    /* 左側資料卡片被引用時的邊框發光效果 */
+    .source-hl-active .source-card-highlight {
+      border-color: #3b82f6 !important;
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25), 0 4px 12px rgba(37, 99, 235, 0.12) !important;
+      background-color: #ffffff !important;
+    }
+
+    /* 自訂捲軸美化 */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased min-h-screen flex flex-col pen-mode-active source-hl-active">
+
+  <!-- 頂部頁頭 (Header) -->
+  <header class="bg-gradient-to-r from-[#1e3a8a] to-[#3b82f6] border-b-4 border-blue-800 text-white shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 py-5 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+      <!-- 左側資訊 -->
+      <div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="bg-yellow-400 text-blue-900 text-xs font-bold px-2.5 py-1 rounded-full uppercase tracking-wide shadow-sm">
+            2026-2027 中六級 公民與社會發展科
+          </span>
+          <span class="bg-blue-900/50 text-blue-100 text-xs px-2.5 py-1 rounded-full border border-blue-400/30">
+            #主題一：一國兩制下的香港
+          </span>
+        </div>
+        <h1 class="text-xl sm:text-2xl font-bold mt-2 tracking-tight">
+          S6 CS-Quiz 06 測驗 - 香港社會的多元文化特徵與弘揚中華文化
+        </h1>
+        <p class="text-blue-100 text-sm mt-1">
+          中華基督教會燕京書院｜三色筆及資料關聯可視化互動題解工作坊
+        </p>
+        <!-- Hash Tags -->
+        <div class="flex flex-wrap gap-1.5 mt-2.5">
+          <span class="text-xs bg-white/15 hover:bg-white/25 px-2 py-0.5 rounded text-blue-50 transition">#選擇題</span>
+          <span class="text-xs bg-white/15 hover:bg-white/25 px-2 py-0.5 rounded text-blue-50 transition">#舉例說明題</span>
+          <span class="text-xs bg-white/15 hover:bg-white/25 px-2 py-0.5 rounded text-blue-50 transition">#資料回應題</span>
+          <span class="text-xs bg-white/15 hover:bg-white/25 px-2 py-0.5 rounded text-blue-50 transition">#多元文化特徵</span>
+          <span class="text-xs bg-white/15 hover:bg-white/25 px-2 py-0.5 rounded text-blue-50 transition">#中外文化藝術交流中心</span>
+          <span class="text-xs bg-white/15 hover:bg-white/25 px-2 py-0.5 rounded text-blue-50 transition">#十四五規劃</span>
+        </div>
+      </div>
+
+      <!-- 右側毛玻璃資訊卡 -->
+      <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-lg p-3.5 text-right text-xs text-white min-w-[200px] self-stretch md:self-auto flex flex-col justify-center">
+        <div class="font-bold text-yellow-300 text-sm mb-1"><i class="fa-solid fa-file-signature mr-1"></i> 測驗檔案資訊</div>
+        <p class="text-blue-100">學年：2026 - 2027 年度</p>
+        <p class="text-blue-100">本題滿分：14 分（全卷 26 分）</p>
+        <p class="text-blue-100 mt-1 pt-1 border-t border-white/20 text-[11px] text-blue-200">
+          <i class="fa-solid fa-star text-yellow-300 mr-1"></i>緊扣 DSE 公開試高頻考點
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <!-- 主內容佈局 (RWD 12欄 Grid) -->
+  <main class="max-w-7xl mx-auto px-4 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6 w-full flex-grow">
+    
+    <!-- 左側欄位：固定式考卷資料冊 (lg:col-span-5) -->
+    <aside class="lg:col-span-5">
+      <div class="sticky top-6 bg-white rounded-xl shadow-md border border-gray-200 overflow-hidden">
+        <!-- 資料冊頁頭 -->
+        <div class="bg-gray-800 text-white px-4 py-3 flex justify-between items-center">
+          <div class="flex items-center gap-2">
+            <i class="fa-solid fa-book-open text-yellow-400"></i>
+            <h2 class="font-bold text-sm tracking-wide">考卷資料冊（完整原文）</h2>
+          </div>
+          <span class="bg-gray-700 text-gray-200 text-xs px-2.5 py-0.5 rounded-full font-medium">
+            共 3 則資料
+          </span>
+        </div>
+
+        <!-- 資料提示條 -->
+        <div class="bg-blue-50 border-b border-blue-100 px-4 py-2 text-xs text-blue-800 flex items-center justify-between">
+          <span><i class="fa-solid fa-wand-magic-sparkles mr-1 text-blue-600"></i>揭曉答案後，對應引文將自動同色高亮</span>
+          <span id="hl-status-badge" class="font-bold text-blue-700">等待揭曉題解</span>
+        </div>
+
+        <!-- 資料內容滾動區 -->
+        <div class="p-4 space-y-4 max-h-[calc(100vh-175px)] overflow-y-auto text-sm leading-relaxed text-gray-700">
+          
+          <!-- 資料 A -->
+          <div id="source-card-A" class="bg-slate-50 border border-gray-200 rounded-lg p-3.5 hover:border-blue-300 transition-all duration-300">
+            <div class="flex items-center justify-between mb-2">
+              <span class="bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-0.5 rounded-md border border-blue-200">
+                資料 A
+              </span>
+              <span class="text-xs text-gray-400">取材自 2021、2022 年新聞報道</span>
+            </div>
+            <p class="mb-2.5 text-justify">
+              香港在「一國兩制」下，擁有中外文化匯聚的獨特優勢，加上廣泛的國際脈絡，<span class="pair-1c-amber">能匯聚世界各地和本地優秀人才。這不但能促進中外文化交流</span>，更可以讓香港成為<span class="pair-1d-purple">促進中華文化在國際間影響力的平台</span>。
+            </p>
+            <p class="text-justify">
+              香港是國際大都會，人口以華人為主，並匯聚其他族裔的人士。<span class="pair-1c-teal">無論是藝術、建築、宗教、節慶、飲食，香港都呈現中外匯聚的多元文化面貌。多元文化豐富了我們的生活</span>，也成為香港社會的特色。
+            </p>
+          </div>
+
+          <!-- 資料 B -->
+          <div id="source-card-B" class="bg-slate-50 border border-gray-200 rounded-lg p-3.5 hover:border-cyan-300 transition-all duration-300">
+            <div class="flex items-center justify-between mb-2">
+              <span class="bg-cyan-100 text-cyan-800 text-xs font-bold px-2.5 py-0.5 rounded-md border border-cyan-200">
+                資料 B
+              </span>
+              <span class="text-xs text-gray-400">取材自 2023 年網上文章及新聞報道</span>
+            </div>
+            <p class="mb-2 font-medium text-gray-800">
+              香港為匯聚世界各地人才的地方，以下是與此相關的看法：
+            </p>
+            <div class="space-y-2 pl-2 border-l-2 border-cyan-300">
+              <p class="text-justify">
+                <strong class="text-cyan-900">甲（在香港工作多年的外國人）：</strong>我在香港與許多國際人才一起工作，<span class="pair-1c-amber">從他們身上汲取來自不同文化背景的知識和專長，擴闊眼界</span>，是很寶貴的經驗。
+              </p>
+              <p class="text-justify">
+                <strong class="text-cyan-900">乙（香港特區政府的主要官員）：</strong><span class="pair-1d-rose">良好的兩文三語環境是香港得以匯聚中外文化的關鍵所在。</span>香港在「一國兩制」下，背靠祖國，聯通世界，成為連接內地與世界的橋樑。
+              </p>
+            </div>
+          </div>
+
+          <!-- 資料 C -->
+          <div id="source-card-C" class="bg-slate-50 border border-gray-200 rounded-lg p-3.5 hover:border-purple-300 transition-all duration-300">
+            <div class="flex items-center justify-between mb-2">
+              <span class="bg-purple-100 text-purple-800 text-xs font-bold px-2.5 py-0.5 rounded-md border border-purple-200">
+                資料 C
+              </span>
+              <span class="text-xs text-gray-400">取材自 2023 年政府新聞公報及新聞報道</span>
+            </div>
+            <p class="mb-2.5 text-justify">
+              <span class="pair-1d-purple">國家「十四五」規劃明確支持香港發展為中外文化藝術交流中心</span>，鼓勵香港為國家作出更大貢獻，提供更多與海內外文化單位交流合作的機會，以藝術展示中華文化的吸引力。
+            </p>
+            <p class="text-justify">
+              憑藉獨特的文化優勢及廣泛的國際脈絡，香港匯聚不同地方的文化藝術，亦將中華文化帶向世界。<span class="pair-1d-blue">特區政府全力發展香港成為中外文化藝術交流中心，包括建設世界級的文化設施。西九文化區是全球規模最大的文化藝術項目之一，區內設有多項世界級藝術及文化設施，例如香港故宮文化博物館、M+博物館、戲曲中心。</span>
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </aside>
+
+    <!-- 右側欄位：控制導航列及題目工作區 (lg:col-span-7) -->
+    <section class="lg:col-span-7 space-y-5">
+      
+      <!-- 頂部控制列與導航 (Control Bar) -->
+      <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-200 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <!-- 題號按鈕組 -->
+        <div class="flex items-center gap-2">
+          <span class="text-xs font-bold text-gray-500 uppercase mr-1">題目切換：</span>
+          <div class="inline-flex rounded-lg shadow-sm" role="group">
+            <button type="button" id="tab-btn-1a" onclick="switchTab('1a')"
+              class="px-4 py-2 text-sm font-bold rounded-l-lg border transition-all bg-blue-600 text-white border-blue-600">
+              1(a) <span class="text-[11px] font-normal opacity-80">1分</span>
+            </button>
+            <button type="button" id="tab-btn-1b" onclick="switchTab('1b')"
+              class="px-4 py-2 text-sm font-bold border-t border-b border-r transition-all bg-white text-gray-700 border-gray-200 hover:bg-gray-50">
+              1(b) <span class="text-[11px] font-normal opacity-80">3分</span>
+            </button>
+            <button type="button" id="tab-btn-1c" onclick="switchTab('1c')"
+              class="px-4 py-2 text-sm font-bold border-t border-b border-r transition-all bg-white text-gray-700 border-gray-200 hover:bg-gray-50">
+              1(c) <span class="text-[11px] font-normal opacity-80">4分</span>
+            </button>
+            <button type="button" id="tab-btn-1d" onclick="switchTab('1d')"
+              class="px-4 py-2 text-sm font-bold rounded-r-lg border-t border-b border-r transition-all bg-white text-gray-700 border-gray-200 hover:bg-gray-50">
+              1(d) <span class="text-[11px] font-normal opacity-80">6分</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 視覺輔助開關區 -->
+        <div class="flex flex-wrap items-center gap-4">
+          <!-- 三色筆模式開關 -->
+          <label class="inline-flex items-center cursor-pointer select-none">
+            <input type="checkbox" id="toggle-pen" class="sr-only peer" checked onchange="togglePenMode()">
+            <div class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-gradient-to-r peer-checked:from-blue-600 peer-checked:to-green-600"></div>
+            <span class="ms-2 text-xs font-bold text-gray-700"><i class="fa-solid fa-pen-nib text-blue-600 mr-1"></i>三色筆標註</span>
+          </label>
+
+          <!-- 資料同色對應開關 -->
+          <label class="inline-flex items-center cursor-pointer select-none">
+            <input type="checkbox" id="toggle-hl" class="sr-only peer" checked onchange="toggleSourceHl()">
+            <div class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-amber-500"></div>
+            <span class="ms-2 text-xs font-bold text-gray-700"><i class="fa-solid fa-highlighter text-amber-500 mr-1"></i>資料對應高亮</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- ==================== 題目 1(a) 工作區 ==================== -->
+      <div id="panel-1a" class="question-panel bg-white rounded-xl shadow-md border border-gray-200 p-6 space-y-6">
+        <!-- 題目頁頭 -->
+        <div class="flex flex-wrap justify-between items-center gap-2 border-b border-gray-100 pb-4">
+          <div class="flex items-center gap-2.5">
+            <span class="bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-1 rounded-md">第 1(a) 題</span>
+            <h3 class="font-bold text-lg text-gray-900">多項選擇題：《基本法》對文化、宗教及語文的保障</h3>
+          </div>
+          <span class="bg-gray-100 text-gray-600 font-bold px-3 py-1 rounded-full text-sm">滿分：1 分</span>
+        </div>
+
+        <!-- 題幹區塊 -->
+        <div class="bg-slate-50 p-4 rounded-lg border border-slate-200 text-sm leading-relaxed space-y-2.5">
+          <p class="font-bold text-gray-900 text-base">根據《基本法》，以下哪些陳述是正確的？</p>
+          <ul class="space-y-1.5 pl-1 text-gray-700">
+            <li><span class="font-bold text-blue-700">(1)</span> 香港居民有進行學術研究、文學藝術創作和其他文化活動的自由。</li>
+            <li><span class="font-bold text-blue-700">(2)</span> 香港居民有宗教信仰的自由，有公開傳教和舉行、參加宗教活動的自由。</li>
+            <li><span class="font-bold text-blue-700">(3)</span> 香港特別行政區的行政機關、立法機關和司法機關，除使用中文外，還可使用英文，英文也是正式語文。</li>
+          </ul>
+        </div>
+
+        <!-- 互動選擇題選項卡片 -->
+        <div class="space-y-2.5" id="mcq-options-1a">
+          <p class="text-xs text-gray-500 font-medium mb-1"><i class="fa-regular fa-hand-pointer mr-1"></i>請點擊下方選項作答，系統將即時核對並顯示解析：</p>
+          <button type="button" onclick="selectMcq('1a', 'A', false)" id="opt-1a-A"
+            class="mcq-btn-1a w-full text-left border-2 border-gray-200 rounded-xl p-3.5 hover:bg-gray-50 transition-all flex items-center justify-between font-medium text-sm">
+            <span><strong class="mr-2">A.</strong> 只有 (1) 及 (2)</span>
+            <span class="status-icon"></span>
+          </button>
+          <button type="button" onclick="selectMcq('1a', 'B', false)" id="opt-1a-B"
+            class="mcq-btn-1a w-full text-left border-2 border-gray-200 rounded-xl p-3.5 hover:bg-gray-50 transition-all flex items-center justify-between font-medium text-sm">
+            <span><strong class="mr-2">B.</strong> 只有 (1) 及 (3)</span>
+            <span class="status-icon"></span>
+          </button>
+          <button type="button" onclick="selectMcq('1a', 'C', false)" id="opt-1a-C"
+            class="mcq-btn-1a w-full text-left border-2 border-gray-200 rounded-xl p-3.5 hover:bg-gray-50 transition-all flex items-center justify-between font-medium text-sm">
+            <span><strong class="mr-2">C.</strong> 只有 (2) 及 (3)</span>
+            <span class="status-icon"></span>
+          </button>
+          <button type="button" onclick="selectMcq('1a', 'D', true)" id="opt-1a-D"
+            class="mcq-btn-1a w-full text-left border-2 border-gray-200 rounded-xl p-3.5 hover:bg-gray-50 transition-all flex items-center justify-between font-medium text-sm">
+            <span><strong class="mr-2">D.</strong> (1)、(2) 及 (3)</span>
+            <span class="status-icon"></span>
+          </button>
+        </div>
+
+        <!-- 揭曉答案按鈕 -->
+        <div id="reveal-btn-wrap-1a" class="pt-2">
+          <button type="button" onclick="revealAns('1a')"
+            class="w-full py-3.5 px-6 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+            <i class="fa-solid fa-lightbulb text-yellow-300"></i>
+            我已思考完畢，查看正確答案與解析
+          </button>
+        </div>
+
+        <!-- 答案與深度解析區 (預設隱藏) -->
+        <div id="ans-box-1a" class="hidden space-y-5 pt-4 border-t-2 border-dashed border-gray-200">
+          <!-- 綠色正確答案框 -->
+          <div class="bg-emerald-50 border-2 border-emerald-400 rounded-xl p-4">
+            <div class="flex items-center gap-2 text-emerald-800 font-bold text-base mb-3">
+              <i class="fa-solid fa-circle-check text-emerald-600 text-xl"></i>
+              <span>正確答案：D. (1)、(2) 及 (3)</span>
+            </div>
+            <div class="space-y-2.5 text-sm text-gray-800 bg-white/80 p-3.5 rounded-lg border border-emerald-200">
+              <p><span class="text-emerald-600 font-bold mr-1">✓ 陳述 (1) 正確：</span>根據《基本法》第三十四條，香港居民有進行學術研究、文學藝術創作和其他文化活動的自由。這為香港成為多元文化之都提供了憲制保障。</p>
+              <p><span class="text-emerald-600 font-bold mr-1">✓ 陳述 (2) 正確：</span>根據《基本法》第三十二條，香港居民有宗教信仰的自由，有公開傳教和舉行、參加宗教活動的自由（例如香港容許佛教、道教、基督教、天主教、伊斯蘭教等並存）。</p>
+              <p><span class="text-emerald-600 font-bold mr-1">✓ 陳述 (3) 正確：</span>根據《基本法》第九條，香港特別行政區的行政機關、立法機關和司法機關，除使用中文外，還可使用英文，英文也是正式語文。這奠定了香港「兩文三語」的制度基礎。</p>
+              <hr class="border-emerald-100 my-2">
+              <p class="text-xs text-gray-600"><span class="text-red-500 font-bold mr-1">✗ 選項 A、B、C 錯誤：</span>三項陳述均為《基本法》明文規定的條文原句，缺一不可，故只有選項 D 完整涵蓋所有正確陳述。</p>
+            </div>
+          </div>
+
+          <!-- 延伸教學模塊 -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="bg-amber-50 border border-amber-200 rounded-xl p-4">
+              <h4 class="font-bold text-amber-900 text-sm mb-1.5">🔍 核心概念與考點</h4>
+              <p class="text-xs text-amber-800 leading-relaxed">
+                本題考核《基本法》第三章「居民的基本權利和義務」（第 32 條宗教自由、第 34 條文化活動自由）及第一章「總則」（第 9 條正式語文）。這些法理基礎正是支撐資料 A 及資料 B 所述「香港多元文化面貌」與「兩文三語環境」的根本制度原因。
+              </p>
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-xl p-4">
+              <h4 class="font-bold text-blue-900 text-sm mb-1.5">🚀 DSE 延伸預測</h4>
+              <p class="text-xs text-blue-800 leading-relaxed">
+                近年 DSE 選擇題常直接引用《基本法》原條文設題。同學溫習時應特別留意《基本法》中有關<strong>教育制度（第 136 條）、文化藝術政策（第 140 條）及對外文化交流（第 149 條）</strong>的條文，提防選項將「可自行制定」竄改為「須由中央審批」等字眼陷阱。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 題目 1(b) 工作區 ==================== -->
+      <div id="panel-1b" class="question-panel hidden bg-white rounded-xl shadow-md border border-gray-200 p-6 space-y-6">
+        <div class="flex flex-wrap justify-between items-center gap-2 border-b border-gray-100 pb-4">
+          <div class="flex items-center gap-2.5">
+            <span class="bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-1 rounded-md">第 1(b) 題</span>
+            <h3 class="font-bold text-lg text-gray-900">舉例說明題：香港中外文化匯聚的社會面貌</h3>
+          </div>
+          <span class="bg-gray-100 text-gray-600 font-bold px-3 py-1 rounded-full text-sm">滿分：3 分</span>
+        </div>
+
+        <div class="bg-slate-50 p-4 rounded-lg border border-slate-200 text-sm leading-relaxed">
+          <p class="font-bold text-gray-900 text-base mb-2">從以下三個範疇：</p>
+          <div class="flex flex-wrap gap-3 mb-2">
+            <span class="bg-white px-3 py-1 rounded border border-gray-300 font-bold text-blue-800">i. 飲食</span>
+            <span class="bg-white px-3 py-1 rounded border border-gray-300 font-bold text-blue-800">ii. 建築</span>
+            <span class="bg-white px-3 py-1 rounded border border-gray-300 font-bold text-blue-800">iii. 節慶</span>
+          </div>
+          <p class="font-bold text-gray-900 text-base">選取一個範疇，以例子說明「香港是中外文化匯聚的社會」。</p>
+          <p class="text-xs text-red-600 mt-1.5 font-medium"><i class="fa-solid fa-triangle-exclamation mr-1"></i>審題提醒：題目要求「選取一個範疇」，切勿貪心全寫（閱卷員只會評閱首個作答的範疇），必須提供「具體香港例子」並緊扣「中外文化如何匯聚/融合」加以說明！</p>
+        </div>
+
+        <!-- 揭曉答案按鈕 -->
+        <div id="reveal-btn-wrap-1b">
+          <button type="button" onclick="revealAns('1b')"
+            class="w-full py-3.5 px-6 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+            <i class="fa-solid fa-lightbulb text-yellow-300"></i>
+            我已思考完畢，查看三色筆示範答案與解析
+          </button>
+        </div>
+
+        <!-- 答案與深度解析區 -->
+        <div id="ans-box-1b" class="hidden space-y-5 pt-4 border-t-2 border-dashed border-gray-200">
+          <!-- 三色筆圖例 -->
+          <div class="flex flex-wrap items-center justify-between gap-2 bg-gray-100 px-3.5 py-2 rounded-lg text-xs">
+            <span class="font-bold text-gray-700">三色筆拆解圖例：</span>
+            <div class="flex flex-wrap gap-3">
+              <span class="flex items-center gap-1"><span class="w-3 h-3 rounded-sm bg-blue-600 inline-block"></span><strong class="text-blue-700">藍字：主題句/選定範疇</strong></span>
+              <span class="flex items-center gap-1"><span class="w-3 h-3 rounded-sm bg-gray-900 inline-block"></span><strong class="text-gray-900">黑字：具體生活例子</strong></span>
+              <span class="flex items-center gap-1"><span class="w-3 h-3 rounded-sm bg-green-700 inline-block"></span><strong class="text-green-700">綠字：中外匯聚推論</strong></span>
+            </div>
+          </div>
+
+          <!-- 範文段落 1：飲食 -->
+          <div class="border border-dashed border-gray-300 bg-slate-50/60 rounded-xl p-4 space-y-2 text-sm leading-relaxed">
+            <div class="text-xs font-bold text-indigo-700 uppercase tracking-wider">【示範選項 i：飲食範疇】（3分滿分寫法）</div>
+            <p>
+              <span class="ans-topic">我選取「飲食」範疇。香港的飲食文化充分體現了中西文化匯聚的特色，其中「港式茶餐廳」便是最具代表性的例子。</span>
+              <span class="ans-source">在茶餐廳的餐牌上，既有中式的干炒牛河、雲吞麵和普洱茶，也有受西方飲食影響的西多士、菠蘿油，甚至出現將中國紅茶與西方淡奶結合而成的「港式絲襪奶茶」，以及咖啡溝紅茶的「鴛鴦」。</span>
+              <span class="ans-explain">這些地道美食既保留了華人傳統的烹調精髓，又融入了西方的食材與飲食習慣，創造出獨特的「港式風味」，印證香港是一個中外文化兼容並蓄、融會貫通的社會。</span>
+            </p>
+          </div>
+
+          <!-- 範文段落 2：建築 -->
+          <div class="border border-dashed border-gray-300 bg-slate-50/60 rounded-xl p-4 space-y-2 text-sm leading-relaxed">
+            <div class="text-xs font-bold text-indigo-700 uppercase tracking-wider">【示範選項 ii：建築範疇】（備選滿分寫法）</div>
+            <p>
+              <span class="ans-topic">我選取「建築」範疇。香港的歷史建築展現了中華傳統建築與西方建築風格並存及融合的面貌，例如「景賢里」或中環一帶的建築群。</span>
+              <span class="ans-source">在香港市區，我們既能看到具有中國嶺南傳統風格的建築（如志蓮淨苑的唐代木結構建築、文武廟的飛簷斗拱），同時在毗鄰又能看見充滿西方新古典主義或現代主義色彩的建築（如終審法院大樓的花崗岩柱廊、聖約翰座堂），甚至有「唐洋合璧」的建築（如景賢里以中式琉璃瓦頂配搭西式建築結構）。</span>
+              <span class="ans-explain">中式傳統建築與西方現代及殖民時期建築在城市空間中相互輝映，反映香港在歷史發展中吸納了不同文化美學，成為中外文化匯聚的社會。</span>
+            </p>
+          </div>
+
+          <!-- 範文段落 3：節慶 -->
+          <div class="border border-dashed border-gray-300 bg-slate-50/60 rounded-xl p-4 space-y-2 text-sm leading-relaxed">
+            <div class="text-xs font-bold text-indigo-700 uppercase tracking-wider">【示範選項 iii：節慶範疇】（備選滿分寫法）</div>
+            <p>
+              <span class="ans-topic">我選取「節慶」範疇。香港的公眾假期及社會節慶活動同時涵蓋中國傳統節日與西方宗教節日，例如農曆新年與聖誕節均獲市民熱烈慶祝。</span>
+              <span class="ans-source">每逢農曆新年，香港市民會逛花市、舞龍舞獅及派利是，展現濃厚的中華傳統習俗；而在聖誕節期間，全港商場及維港兩岸均會亮起璀璨的聖誕燈飾，市民亦會舉辦聖誕派對及參與教會活動。此外，香港更會舉辦結合中西元素的節慶，如農曆新年花車巡遊匯演便邀請世界各地表演隊伍參與。</span>
+              <span class="ans-explain">不同族裔和文化背景的市民都能在香港自由慶祝各自的傳統節日，且市民普遍樂於參與中西各類慶典，充分說明香港是一個中外文化匯聚的多元社會。</span>
+            </p>
+          </div>
+
+          <!-- 延伸教學模塊 -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="bg-amber-50 border border-amber-200 rounded-xl p-4">
+              <h4 class="font-bold text-amber-900 text-sm mb-1.5">🔍 核心評分標準（3分制）</h4>
+              <ul class="text-xs text-amber-800 space-y-1 list-disc pl-4">
+                <li><strong>3 分（上品）：</strong>清楚選定一個範疇，提供具體且準確的香港例子，並能扣緊「中＋外文化元素如何並存或融合」作清晰說明。</li>
+                <li><strong>2 分（中品）：</strong>能舉出合適例子，但僅單向描述中式或西式文化，未能充分點出「中外匯聚」的互動關係。</li>
+                <li><strong>0-1 分（下品）：</strong>例子空泛（如只寫「香港有很多外國餐廳」）或離題。</li>
+              </ul>
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-xl p-4">
+              <h4 class="font-bold text-blue-900 text-sm mb-1.5">🚀 DSE 延伸預測</h4>
+              <p class="text-xs text-blue-800 leading-relaxed">
+                本題直接改編自 <strong>2025 年 DSE 公民科第 3(b) 題</strong>！考評局極重視學生將課程概念「生活化」的能力。未來可能會改考「非物質文化遺產」（如長洲太平清醮、大坑舞火龍）或「文化藝術活動」（如香港藝術節、巴塞爾藝術展），同學宜為每個範疇儲備 1-2 個「中西合璧」的王牌例子。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 題目 1(c) 工作區 ==================== -->
+      <div id="panel-1c" class="question-panel hidden bg-white rounded-xl shadow-md border border-gray-200 p-6 space-y-6">
+        <div class="flex flex-wrap justify-between items-center gap-2 border-b border-gray-100 pb-4">
+          <div class="flex items-center gap-2.5">
+            <span class="bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-1 rounded-md">第 1(c) 題</span>
+            <h3 class="font-bold text-lg text-gray-900">資料回應題：中外文化匯聚對香港社會的好處</h3>
+          </div>
+          <span class="bg-gray-100 text-gray-600 font-bold px-3 py-1 rounded-full text-sm">滿分：4 分</span>
+        </div>
+
+        <div class="bg-slate-50 p-4 rounded-lg border border-slate-200 text-sm leading-relaxed">
+          <p class="font-bold text-gray-900 text-base">
+            中外文化匯聚為香港社會帶來什麼好處？參考資料 A 及 B，指出及解釋兩項好處。
+          </p>
+          <p class="text-xs text-blue-700 mt-1.5 font-medium">
+            <i class="fa-solid fa-compass mr-1"></i>作答策略：題目明確要求「參考資料 A 及 B」且「指出及解釋兩項好處」（每項 2 分，共 4 分）。必須從資料中提煉論點，並透過因果推論說明如何惠及「香港社會」。
+          </p>
+        </div>
+
+        <!-- 揭曉答案按鈕 -->
+        <div id="reveal-btn-wrap-1c">
+          <button type="button" onclick="revealAns('1c')"
+            class="w-full py-3.5 px-6 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+            <i class="fa-solid fa-lightbulb text-yellow-300"></i>
+            我已思考完畢，查看三色筆示範答案與資料高亮
+          </button>
+        </div>
+
+        <!-- 答案與深度解析區 -->
+        <div id="ans-box-1c" class="hidden space-y-5 pt-4 border-t-2 border-dashed border-gray-200">
+          <!-- 三色筆與資料同色圖例 -->
+          <div class="bg-gray-100 px-3.5 py-2.5 rounded-lg text-xs space-y-1.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-bold text-gray-700">三色筆結構圖例：</span>
+              <div class="flex flex-wrap gap-3">
+                <span><strong class="text-blue-700">藍字：主題句（好處）</strong></span>
+                <span><strong class="text-gray-900">黑字：引用資料證據</strong></span>
+                <span><strong class="text-green-700">綠字：推論解釋（對社會的裨益）</strong></span>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-3 pt-1 border-t border-gray-200">
+              <span class="font-bold text-gray-700">左欄資料同色追蹤：</span>
+              <span class="bg-amber-100 border-b-2 border-amber-500 px-1.5 py-0.5 rounded text-gray-800">琥珀色：人才匯聚與視野拓闊（資料 A、B）</span>
+              <span class="bg-teal-100 border-b-2 border-teal-500 px-1.5 py-0.5 rounded text-gray-800">青綠色：豐富生活與文化多樣性（資料 A）</span>
+            </div>
+          </div>
+
+          <!-- 論點一 -->
+          <div class="border border-dashed border-gray-300 bg-slate-50/60 rounded-xl p-4 space-y-2 text-sm leading-relaxed">
+            <div class="text-xs font-bold text-amber-700 uppercase">【好處一：匯聚國際人才及拓闊市民視野】（2分）</div>
+            <p>
+              <span class="ans-topic">首先，中外文化匯聚有助香港吸引世界各地的優秀人才，並促進知識交流與拓闊市民的國際視野。</span>
+              <span class="ans-source pair-1c-amber">根據資料 A，香港擁有中外文化匯聚的獨特優勢及廣泛國際脈絡，能匯聚世界各地和本地優秀人才，促進中外文化交流；資料 B 的受訪者甲亦指出，在香港與不同文化背景的國際人才共事，能從他們身上汲取知識和專長，擴闊眼界。</span>
+              <span class="ans-explain">當來自五湖四海的專才願意來港工作及定居，不僅能為香港的創科、金融及文化產業注入新思維與專業技能，更能讓本地市民在日常工作和生活中與不同文化互動，培養具備世界視野與創新能力的公民素養，從而提升香港社會的整體競爭力。</span>
+            </p>
+          </div>
+
+          <!-- 論點二 -->
+          <div class="border border-dashed border-gray-300 bg-slate-50/60 rounded-xl p-4 space-y-2 text-sm leading-relaxed">
+            <div class="text-xs font-bold text-teal-700 uppercase">【好處二：豐富市民日常生活及塑造多元文化特色】（2分）</div>
+            <p>
+              <span class="ans-topic">其次，中外文化匯聚能夠豐富香港市民的日常生活體驗，並促進不同族裔的共融與和諧。</span>
+              <span class="ans-source pair-1c-teal">資料 A 指出，香港在藝術、建築、宗教、節慶及飲食等範疇均呈現中外匯聚的多元文化面貌，多元文化豐富了我們的生活，也成為香港社會的特色。</span>
+              <span class="ans-explain">市民無須遠赴海外，便能在本地享受到多元化的美食、欣賞國際級的藝術展覽及體驗中西節慶，大幅提升生活素質與精神文化享受；同時，這種兼收並蓄的氛圍培養了市民尊重與包容差異的態度，促進華人與其他少數族裔之間的相互理解與融和共處，維持社會的穩定與活力。</span>
+            </p>
+          </div>
+
+          <!-- 延伸教學模塊 -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="bg-amber-50 border border-amber-200 rounded-xl p-4">
+              <h4 class="font-bold text-amber-900 text-sm mb-1.5">🔍 核心概念與評分標準</h4>
+              <p class="text-xs text-amber-800 leading-relaxed">
+                對應課程指引「主題一：香港社會的多元文化特徵」學習重點——<strong>多元文化特徵對於香港社會的積極意義</strong>（推動文化兼收並蓄、文化創新、促進族裔融和、培養具世界視野的公民素養）。評分採取「每點 2 分」原則：<strong>1 分概念提煉＋資料引用，1 分深入推論對香港社會的具體好處</strong>（切忌只抄錄資料而不作解釋）。
+              </p>
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-xl p-4">
+              <h4 class="font-bold text-blue-900 text-sm mb-1.5">🚀 DSE 延伸預測</h4>
+              <p class="text-xs text-blue-800 leading-relaxed">
+                本題改編自 <strong>2025 DSE 公民科第 3(c) 題</strong>。除了考核「好處」外，DSE 亦可能從<strong>「挑戰與應對」</strong>角度提問，例如：「少數族裔在香港生活可能面對什麼文化或語言障礙？政府及社會可如何促進共融？」同學需懂得將「兩文三語」、「文化敏感度」及「共融政策」連結作答。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 題目 1(d) 工作區 ==================== -->
+      <div id="panel-1d" class="question-panel hidden bg-white rounded-xl shadow-md border border-gray-200 p-6 space-y-6">
+        <div class="flex flex-wrap justify-between items-center gap-2 border-b border-gray-100 pb-4">
+          <div class="flex items-center gap-2.5">
+            <span class="bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-1 rounded-md">第 1(d) 題</span>
+            <h3 class="font-bold text-lg text-gray-900">高階論證題：香港弘揚中華文化的獨特優勢</h3>
+          </div>
+          <span class="bg-gray-100 text-gray-600 font-bold px-3 py-1 rounded-full text-sm">滿分：6 分</span>
+        </div>
+
+        <div class="bg-slate-50 p-4 rounded-lg border border-slate-200 text-sm leading-relaxed">
+          <p class="font-bold text-gray-900 text-base">
+            香港具備那些優勢有助弘揚中華文化？參考資料及就你所知，解釋你的答案。
+          </p>
+          <p class="text-xs text-purple-700 mt-1.5 font-medium">
+            <i class="fa-solid fa-layer-group mr-1"></i>高分秘訣（6分題）：題目包含「參考資料」及「就你所知」兩大指令！建議採用<strong>「3 個完整論點（每段 2 分）」</strong>結構：其中 2 個論點緊扣資料 A、B、C（政策支持、世界級文化設施、兩文三語環境），另 1 個論點運用「就你所知」（如中西文化交融的創意轉化能力 / 自由開放的資訊與旅遊樞紐地位），方能穩奪最高層級分數！
+          </p>
+        </div>
+
+        <!-- 揭曉答案按鈕 -->
+        <div id="reveal-btn-wrap-1d">
+          <button type="button" onclick="revealAns('1d')"
+            class="w-full py-3.5 px-6 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+            <i class="fa-solid fa-lightbulb text-yellow-300"></i>
+            我已思考完畢，查看三色筆滿分示範與資料對應高亮
+          </button>
+        </div>
+
+        <!-- 答案與深度解析區 -->
+        <div id="ans-box-1d" class="hidden space-y-5 pt-4 border-t-2 border-dashed border-gray-200">
+          <!-- 三色筆與資料同色圖例 -->
+          <div class="bg-gray-100 px-3.5 py-2.5 rounded-lg text-xs space-y-1.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-bold text-gray-700">三色筆結構圖例：</span>
+              <div class="flex flex-wrap gap-3">
+                <span><strong class="text-blue-700">藍字：主題句（優勢維度）</strong></span>
+                <span><strong class="text-gray-900">黑字：資料證據 / 個人知識實例</strong></span>
+                <span><strong class="text-green-700">綠字：扣題推論（如何助弘揚中華文化）</strong></span>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 pt-1 border-t border-gray-200">
+              <span class="font-bold text-gray-700">左欄資料同色追蹤：</span>
+              <span class="bg-purple-100 border-b-2 border-purple-500 px-1.5 py-0.5 rounded text-gray-800">紫色：國家政策與平台優勢（資料 A、C）</span>
+              <span class="bg-blue-100 border-b-2 border-blue-500 px-1.5 py-0.5 rounded text-gray-800">藍色：世界級文化基建（資料 C）</span>
+              <span class="bg-rose-100 border-b-2 border-rose-500 px-1.5 py-0.5 rounded text-gray-800">粉紅色：兩文三語與橋樑優勢（資料 B）</span>
+              <span class="bg-yellow-100 border-b-2 border-dashed border-yellow-600 px-1.5 py-0.5 rounded text-gray-800">黃色：就我所知（創意產業與旅遊樞紐）</span>
+            </div>
+          </div>
+
+          <!-- 論點一：國家政策支持與世界級設施 -->
+          <div class="border border-dashed border-gray-300 bg-slate-50/60 rounded-xl p-4 space-y-2 text-sm leading-relaxed">
+            <div class="text-xs font-bold text-purple-700 uppercase">【優勢一：國家政策支持及世界級文化基建】（參考資料 A 及 C）</div>
+            <p>
+              <span class="ans-topic">第一，香港獲得國家戰略規劃的明確支持，並擁有世界級的文化藝術設施，為展示中華文化提供頂級舞台。</span>
+              <span class="ans-source"><span class="pair-1d-purple">資料 A 及 C 指出，國家「十四五」規劃明確支持香港發展為中外文化藝術交流中心，鼓勵香港以藝術展示中華文化的吸引力，成為促進中華文化在國際間影響力的平台；</span><span class="pair-1d-blue">同時，特區政府全力建設西九文化區等世界級文化設施，區內設有香港故宮文化博物館、M+博物館及戲曲中心。</span></span>
+              <span class="ans-explain">透過國家政策賦能及頂尖場館的硬件配合，香港能夠舉辦高規格的中華文物展覽（如故宮珍寶展）及傳統戲曲表演，吸引海內外觀眾親身鑑賞中華文化的深厚底蘊，並促進與國際文化機構的策展合作，有效把中華文化推向國際舞台。</span>
+            </p>
+          </div>
+
+          <!-- 論點二：兩文三語與中外橋樑優勢 -->
+          <div class="border border-dashed border-gray-300 bg-slate-50/60 rounded-xl p-4 space-y-2 text-sm leading-relaxed">
+            <div class="text-xs font-bold text-rose-700 uppercase">【優勢二：「一國兩制」下的兩文三語環境與國際聯繫】（參考資料 B）</div>
+            <p>
+              <span class="ans-topic">第二，香港在「一國兩制」下具備良好的兩文三語環境及背靠祖國、聯通世界的獨特地位，有助消除文化傳播的語言隔閡。</span>
+              <span class="ans-source pair-1d-rose">正如資料 B 中特區政府官員指出，良好的兩文三語環境是香港得以匯聚中外文化的關鍵所在，香港在「一國兩制」下背靠祖國、聯通世界，成為連接內地與世界的橋樑。</span>
+              <span class="ans-explain">由於香港既深諳中華傳統文化脈絡，又精通國際通用的英語及西方表達語境，本地文化工作者能以更貼近外國受眾的語言和敘事方式，精準翻譯及詮釋中華文化經典與現代故事，令國際社會更容易理解並產生共鳴，從而提升中華文化的軟實力與國際傳播效能。</span>
+            </p>
+          </div>
+
+          <!-- 論點三：就你所知（創意文化產業轉化與國際旅遊樞紐） -->
+          <div class="border border-dashed border-gray-300 bg-slate-50/60 rounded-xl p-4 space-y-2 text-sm leading-relaxed">
+            <div class="text-xs font-bold text-yellow-700 uppercase">【優勢三：蓬勃的創意文化產業與國際旅遊會展樞紐】（就你所知）</div>
+            <p>
+              <span class="ans-topic">第三，香港擁有成熟的創意文化產業、自由開放的資訊環境及發達的國際航空旅遊網絡，有助創新中華文化的現代表達。</span>
+              <span class="ans-source pair-1d-own">就我所知，香港的電影、流行音樂及設計產業享譽國際（例如金庸武俠小說改編影視作品、李小龍及成龍的功夫電影，以及近年政府舉辦的「中華文化節」和國際藝術博覽會），加上香港作為國際航空樞紐，每年吸引數千萬名來自世界各地的旅客。</span>
+              <span class="ans-explain">香港善於將傳統中華文化元素（如武術、書法、傳統節慶）與現代流行文化、數碼科技及國際商業模式相結合，讓中華文化以更時尚、具吸引力的方式走向全球；同時，大量訪港國際旅客亦能透過親身旅遊體驗感受中華文化魅力，使香港成為向世界說好中國故事的重要窗口。</span>
+            </p>
+          </div>
+
+          <!-- 評分標準表格 -->
+          <div class="bg-emerald-50/70 border border-emerald-200 rounded-xl p-4 overflow-x-auto">
+            <h4 class="font-bold text-emerald-900 text-sm mb-2.5"><i class="fa-solid fa-table-list mr-1.5"></i>DSE 6 分題等級評分維度表</h4>
+            <table class="w-full text-xs text-left border-collapse">
+              <thead>
+                <tr class="bg-emerald-100/80 text-emerald-900 border-b border-emerald-200">
+                  <th class="p-2 font-bold w-20">等級分數</th>
+                  <th class="p-2 font-bold">能力表現與作答要求</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-emerald-200/60 text-gray-800">
+                <tr>
+                  <td class="p-2 font-bold text-emerald-800">5 - 6 分<br>(上品)</td>
+                  <td class="p-2">全面且深入解釋多項香港優勢（至少 3 項）；<strong>兼顧「參考資料」與「就你所知」</strong>；能具體連結「優勢特徵 → 傳播轉化機制 → 弘揚中華文化效果」，邏輯嚴密，概念運用準確。</td>
+                </tr>
+                <tr>
+                  <td class="p-2 font-bold text-amber-800">3 - 4 分<br>(中品)</td>
+                  <td class="p-2">能指出 2 項優勢並作一般性解釋，但推論較簡略，或僅依賴資料而欠缺「就你所知」的延伸例子。</td>
+                </tr>
+                <tr>
+                  <td class="p-2 font-bold text-gray-600">1 - 2 分<br>(下品)</td>
+                  <td class="p-2">僅羅列零碎資料字眼（如只寫「有西九文化區」、「有兩文三語」），未能解釋該條件如何有助「弘揚中華文化」。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- 延伸教學模塊 -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="bg-amber-50 border border-amber-200 rounded-xl p-4">
+              <h4 class="font-bold text-amber-900 text-sm mb-1.5">🔍 核心概念整合</h4>
+              <p class="text-xs text-amber-800 leading-relaxed">
+                本題橫跨<strong>主題一（「一國兩制」的獨特優勢、香港多元文化特徵）</strong>與<strong>主題二（國家「十四五」規劃與香港融入國家發展大局）</strong>。答題關鍵在於緊扣「<strong>背靠祖國、聯通世界</strong>」的核心定位，說明香港並非單純保存傳統文化，而是擔當<strong>「轉譯者」與「推廣平台」</strong>的角色。
+              </p>
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-xl p-4">
+              <h4 class="font-bold text-blue-900 text-sm mb-1.5">🚀 DSE 延伸預測</h4>
+              <p class="text-xs text-blue-800 leading-relaxed">
+                本題改編自 <strong>2025 DSE 公民科第 3(d) 題</strong>。未來 DSE 可能會進一步延伸至<strong>「建議題」</strong>，例如：「特區政府及文化界可採取什麼措施，進一步鞏固香港作為『中外文化藝術交流中心』的地位？」同學可從<strong>善用創新科技（如故宮數字化展覽）、加強大灣區文化聯動、舉辦國際文化盛事及培育本地文創人才</strong>四個方向作答。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- 頁腳 (Footer) -->
+  <footer class="bg-gray-900 text-gray-400 py-4 border-t border-gray-800 text-center text-xs mt-auto">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-2">
+      <p>中華基督教會燕京書院｜中六級 公民與社會發展科 互動題解系統</p>
+      <p class="text-gray-500">三色筆寫作法：藍字主題句 · 黑字引資料 · 綠字深推論</p>
+    </div>
+  </footer>
+
+  <!-- 互動控制 JavaScript -->
+  <script>
+    // 記錄當前分頁與各題是否已揭曉答案
+    let currentTab = '1a';
+    const revealedState = {
+      '1a': false,
+      '1b': false,
+      '1c': false,
+      '1d': false
+    };
+
+    // 各題目對應需要發光提示的左側資料卡片 ID
+    const questionSourceMap = {
+      '1a': [],
+      '1b': [],
+      '1c': ['source-card-A', 'source-card-B'],
+      '1d': ['source-card-A', 'source-card-B', 'source-card-C']
+    };
+
+    // 1. 切換題目分頁
+    function switchTab(tabId) {
+      currentTab = tabId;
+
+      // 隱藏所有題目面板，顯示目標面板
+      document.querySelectorAll('.question-panel').forEach(panel => {
+        panel.classList.add('hidden');
+      });
+      const activePanel = document.getElementById('panel-' + tabId);
+      if (activePanel) {
+        activePanel.classList.remove('hidden');
+      }
+
+      // 更新導航按鈕樣式
+      ['1a', '1b', '1c', '1d'].forEach(id => {
+        const btn = document.getElementById('tab-btn-' + id);
+        if (!btn) return;
+        if (id === tabId) {
+          btn.classList.remove('bg-white', 'text-gray-700', 'border-gray-200', 'hover:bg-gray-50');
+          btn.classList.add('bg-blue-600', 'text-white', 'border-blue-600');
+        } else {
+          btn.classList.remove('bg-blue-600', 'text-white', 'border-blue-600');
+          btn.classList.add('bg-white', 'text-gray-700', 'border-gray-200', 'hover:bg-gray-50');
+        }
+      });
+
+      // 更新左側資料動態高亮狀態
+      updateSourceHighlightState();
+    }
+
+    // 2. 揭曉答案與解析
+    function revealAns(tabId) {
+      revealedState[tabId] = true;
+
+      const btnWrap = document.getElementById('reveal-btn-wrap-' + tabId);
+      const ansBox = document.getElementById('ans-box-' + tabId);
+
+      if (btnWrap) btnWrap.classList.add('hidden');
+      if (ansBox) ansBox.classList.remove('hidden');
+
+      // 若是 1a 選擇題，直接把正確選項 D 標示出來
+      if (tabId === '1a') {
+        const correctBtn = document.getElementById('opt-1a-D');
+        if (correctBtn && !correctBtn.classList.contains('border-green-500')) {
+          correctBtn.classList.remove('border-gray-200', 'hover:bg-gray-50');
+          correctBtn.classList.add('border-green-500', 'bg-green-50/50', 'text-green-800');
+          correctBtn.querySelector('.status-icon').innerHTML = '<i class="fa-solid fa-circle-check text-green-600 text-lg"></i>';
+        }
+      }
+
+      // 更新左側資料動態高亮狀態
+      updateSourceHighlightState();
+    }
+
+    // 選擇題互動點擊邏輯
+    function selectMcq(tabId, optionKey, isCorrect) {
+      const allBtns = document.querySelectorAll('.mcq-btn-' + tabId);
+      // 重置所有按鈕樣式
+      allBtns.forEach(btn => {
+        btn.classList.remove(
+          'border-green-500', 'bg-green-50/50', 'text-green-800',
+          'border-red-400', 'bg-red-50/50', 'text-red-800'
+        );
+        btn.classList.add('border-gray-200', 'hover:bg-gray-50');
+        btn.querySelector('.status-icon').innerHTML = '';
+      });
+
+      const clickedBtn = document.getElementById(`opt-${tabId}-${optionKey}`);
+      clickedBtn.classList.remove('border-gray-200', 'hover:bg-gray-50');
+
+      if (isCorrect) {
+        clickedBtn.classList.add('border-green-500', 'bg-green-50/50', 'text-green-800');
+        clickedBtn.querySelector('.status-icon').innerHTML = '<span class="text-xs font-bold mr-1">答對了！</span><i class="fa-solid fa-circle-check text-green-600 text-lg"></i>';
+        // 答對後自動展開詳細解析
+        revealAns(tabId);
+      } else {
+        clickedBtn.classList.add('border-red-400', 'bg-red-50/50', 'text-red-800');
+        clickedBtn.querySelector('.status-icon').innerHTML = '<span class="text-xs font-bold mr-1">再想想！</span><i class="fa-solid fa-circle-xmark text-red-500 text-lg"></i>';
+      }
+    }
+
+    // 3. 切換三色筆動態標註模式
+    function togglePenMode() {
+      const isChecked = document.getElementById('toggle-pen').checked;
+      if (isChecked) {
+        document.body.classList.add('pen-mode-active');
+      } else {
+        document.body.classList.remove('pen-mode-active');
+      }
+    }
+
+    // 4. 切換資料同色對應高亮開關
+    function toggleSourceHl() {
+      const isChecked = document.getElementById('toggle-hl').checked;
+      if (isChecked) {
+        document.body.classList.add('source-hl-active');
+      } else {
+        document.body.classList.remove('source-hl-active');
+      }
+      updateSourceHighlightState();
+    }
+
+    // 5. 核心動態高亮邏輯：確保每次只顯示當前已揭曉題目的對應資料高亮
+    function updateSourceHighlightState() {
+      const body = document.body;
+      const statusBadge = document.getElementById('hl-status-badge');
+
+      // 步驟 A：清除 body 上所有舊的 hl-active-[題號] class
+      body.classList.remove('hl-active-1a', 'hl-active-1b', 'hl-active-1c', 'hl-active-1d');
+
+      // 步驟 B：清除左側所有資料卡片的發光邊框
+      ['source-card-A', 'source-card-B', 'source-card-C'].forEach(cardId => {
+        const card = document.getElementById(cardId);
+        if (card) card.classList.remove('source-card-highlight');
+      });
+
+      const isHlEnabled = document.getElementById('toggle-hl').checked;
+
+      // 步驟 C：判斷當前打開的題號及答案是否已揭曉
+      if (revealedState[currentTab]) {
+        body.classList.add('hl-active-' + currentTab);
+
+        const targetCards = questionSourceMap[currentTab] || [];
+        if (isHlEnabled && targetCards.length > 0) {
+          targetCards.forEach(cardId => {
+            const card = document.getElementById(cardId);
+            if (card) card.classList.add('source-card-highlight');
+          });
+          if (statusBadge) {
+            statusBadge.textContent = `正顯示第 ${currentTab} 題引用出處`;
+            statusBadge.className = 'font-bold text-amber-600';
+          }
+        } else if (targetCards.length === 0) {
+          if (statusBadge) {
+            statusBadge.textContent = `第 ${currentTab} 題無需直接引用資料`;
+            statusBadge.className = 'font-medium text-gray-500';
+          }
+        } else {
+          if (statusBadge) {
+            statusBadge.textContent = '資料高亮已手動關閉';
+            statusBadge.className = 'font-medium text-gray-400';
+          }
+        }
+      } else {
+        if (statusBadge) {
+          statusBadge.textContent = `請先揭曉第 ${currentTab} 題答案`;
+          statusBadge.className = 'font-bold text-blue-700';
+        }
+      }
+    }
+  </script>
+</body>
+</html>
